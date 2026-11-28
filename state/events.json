@@ -31,27 +31,27 @@
 },
 "36073": {
 "when": "28.11.2026 13:45",
-"status": "full",
+"status": "resv",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36245": {
 "when": "28.11.2026 14:00",
-"status": "full",
+"status": "resv",
 "title": "Kurs Sitzschulung (Nadja Eichholz)"
 },
 "36078": {
 "when": "28.11.2026 18:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36079": {
 "when": "28.11.2026 19:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36080": {
 "when": "28.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36235": {
@@ -90,7 +90,7 @@
 "title": "(S+P) Einzelstunde"
 },
 "36246": {
-"when": "29.11.2026 14:00",
+"when": "29.11.2026 13:45",
 "status": "full",
 "title": "Kurs Sitzschulung (Nadja Eichholz)"
 },
