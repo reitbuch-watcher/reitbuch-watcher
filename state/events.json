@@ -1,92 +1,37 @@
 {
-"36234": {
-"when": "28.11.2026 09:00",
-"status": "resv",
-"title": "Kurs Sitzschulung (Nadja Eichholz)"
-},
-"36068": {
-"when": "28.11.2026 10:00",
-"status": "resv",
-"title": "(S) Dressur 1 (Anfänger)"
-},
-"36069": {
-"when": "28.11.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36070": {
-"when": "28.11.2026 12:00",
-"status": "resv",
-"title": "(S+P) Longe"
-},
-"36071": {
-"when": "28.11.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36072": {
-"when": "28.11.2026 13:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36073": {
-"when": "28.11.2026 13:45",
-"status": "resv",
-"title": "(S) Schnupper-Reitstunde"
-},
-"36245": {
-"when": "28.11.2026 14:00",
-"status": "resv",
-"title": "Kurs Sitzschulung (Nadja Eichholz)"
-},
-"36078": {
-"when": "28.11.2026 18:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36079": {
-"when": "28.11.2026 19:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36080": {
-"when": "28.11.2026 20:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
 "36235": {
 "when": "29.11.2026 09:00",
-"status": "full",
+"status": "resv",
 "title": "Kurs Sitzschulung (Nadja Eichholz)"
 },
 "36081": {
 "when": "29.11.2026 10:45",
-"status": "mind",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36082": {
 "when": "29.11.2026 11:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36083": {
 "when": "29.11.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36084": {
 "when": "29.11.2026 12:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36085": {
 "when": "29.11.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36086": {
 "when": "29.11.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36246": {
@@ -406,7 +351,7 @@
 },
 "36175": {
 "when": "03.12.2026 20:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Dressur 2+3"
 },
 "36176": {
@@ -616,17 +561,17 @@
 },
 "36217": {
 "when": "06.12.2026 17:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36218": {
 "when": "06.12.2026 17:30",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36219": {
 "when": "06.12.2026 18:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36220": {
@@ -1011,7 +956,7 @@
 },
 "36456": {
 "when": "12.12.2026 12:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36457": {
@@ -1421,7 +1366,7 @@
 },
 "36400": {
 "when": "19.12.2026 12:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36401": {
@@ -1521,17 +1466,17 @@
 },
 "36421": {
 "when": "20.12.2026 17:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36422": {
 "when": "20.12.2026 17:30",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36423": {
 "when": "20.12.2026 18:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36424": {
