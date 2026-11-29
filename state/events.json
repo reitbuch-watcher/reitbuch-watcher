@@ -36,102 +36,102 @@
 },
 "36246": {
 "when": "29.11.2026 13:45",
-"status": "full",
+"status": "resv",
 "title": "Kurs Sitzschulung (Nadja Eichholz)"
 },
 "36087": {
 "when": "29.11.2026 14:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36088": {
 "when": "29.11.2026 15:00",
-"status": "free",
+"status": "resv",
 "title": "Unterricht: Umgang mit dem Pferd"
 },
 "36089": {
 "when": "29.11.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36447": {
 "when": "29.11.2026 17:00",
-"status": "full",
+"status": "resv",
 "title": "Üben Weihnachtsquadrille"
 },
 "36090": {
 "when": "29.11.2026 17:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36091": {
-"when": "29.11.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36092": {
 "when": "29.11.2026 18:00",
-"status": "full",
+"status": "resv",
 "title": "(S) Beritt Schulpferd"
 },
 "36096": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
 },
 "36097": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
 },
 "36098": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
 },
 "36099": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
+},
+"36478": {
+"when": "29.11.2026 20:00",
+"status": "resv",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36093": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
 },
 "36094": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
 },
 "36095": {
 "when": "29.11.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
 },
 "36100": {
 "when": "29.11.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
 },
 "36101": {
 "when": "29.11.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
 },
 "36102": {
 "when": "29.11.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
 "36103": {
 "when": "29.11.2026 21:00",
-"status": "free",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36104": {
 "when": "29.11.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
 },
 "36474": {
@@ -144,10 +144,20 @@
 "status": "free",
 "title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
+"36476": {
+"when": "30.11.2026 17:00",
+"status": "full",
+"title": "(S) Beritt Schulpferd"
+},
 "36470": {
 "when": "30.11.2026 17:30",
 "status": "wait",
 "title": "(P) Einzelstunde"
+},
+"36477": {
+"when": "30.11.2026 17:30",
+"status": "full",
+"title": "(S) Beritt Schulpferd"
 },
 "36469": {
 "when": "30.11.2026 18:00",
@@ -226,7 +236,7 @@
 },
 "36150": {
 "when": "01.12.2026 19:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36151": {
@@ -246,7 +256,7 @@
 },
 "36154": {
 "when": "02.12.2026 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36155": {
@@ -491,7 +501,7 @@
 },
 "36203": {
 "when": "05.12.2026 17:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Springen"
 },
 "36204": {
@@ -781,7 +791,7 @@
 },
 "36284": {
 "when": "09.12.2026 20:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Stangentraining"
 },
 "36285": {
@@ -1166,7 +1176,7 @@
 },
 "36360": {
 "when": "16.12.2026 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36361": {
@@ -1191,7 +1201,7 @@
 },
 "36365": {
 "when": "16.12.2026 20:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Stangentraining"
 },
 "36366": {
@@ -1396,7 +1406,7 @@
 },
 "36407": {
 "when": "19.12.2026 17:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Springen"
 },
 "36408": {
