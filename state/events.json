@@ -1,148 +1,13 @@
 {
-"36235": {
-"when": "29.11.2026 09:00",
-"status": "resv",
-"title": "Kurs Sitzschulung (Nadja Eichholz)"
+"36479": {
+"when": "30.11.2026 15:30",
+"status": "wait",
+"title": "Beritt mit Vor- und Nachbereitung"
 },
-"36081": {
-"when": "29.11.2026 10:45",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36082": {
-"when": "29.11.2026 11:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36083": {
-"when": "29.11.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36084": {
-"when": "29.11.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36085": {
-"when": "29.11.2026 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36086": {
-"when": "29.11.2026 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36246": {
-"when": "29.11.2026 13:45",
-"status": "resv",
-"title": "Kurs Sitzschulung (Nadja Eichholz)"
-},
-"36087": {
-"when": "29.11.2026 14:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36088": {
-"when": "29.11.2026 15:00",
-"status": "resv",
-"title": "Unterricht: Umgang mit dem Pferd"
-},
-"36089": {
-"when": "29.11.2026 16:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36447": {
-"when": "29.11.2026 17:00",
-"status": "resv",
-"title": "Üben Weihnachtsquadrille"
-},
-"36090": {
-"when": "29.11.2026 17:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36092": {
-"when": "29.11.2026 18:00",
-"status": "resv",
-"title": "(S) Beritt Schulpferd"
-},
-"36096": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
-},
-"36097": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
-},
-"36098": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
-},
-"36099": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
-},
-"36478": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
-"36093": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
-},
-"36094": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
-},
-"36095": {
-"when": "29.11.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
-},
-"36100": {
-"when": "29.11.2026 21:00",
-"status": "resv",
-"title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
-},
-"36101": {
-"when": "29.11.2026 21:00",
-"status": "resv",
-"title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
-},
-"36102": {
-"when": "29.11.2026 21:00",
-"status": "resv",
-"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
-},
-"36103": {
-"when": "29.11.2026 21:00",
-"status": "resv",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
-"36104": {
-"when": "29.11.2026 21:00",
-"status": "resv",
-"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
-},
-"36474": {
-"when": "29.11.2026 22:00",
-"status": "free",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
-"36475": {
-"when": "29.11.2026 23:00",
-"status": "free",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
+"36480": {
+"when": "30.11.2026 16:30",
+"status": "wait",
+"title": "Beritt mit Vor- und Nachbereitung"
 },
 "36476": {
 "when": "30.11.2026 17:00",
@@ -176,7 +41,7 @@
 },
 "36472": {
 "when": "30.11.2026 19:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Einzelstunde"
 },
 "36139": {
@@ -306,7 +171,7 @@
 },
 "36164": {
 "when": "03.12.2026 12:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Einzelstunde"
 },
 "36165": {
@@ -391,7 +256,7 @@
 },
 "36182": {
 "when": "04.12.2026 16:00",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36183": {
@@ -551,7 +416,7 @@
 },
 "36213": {
 "when": "06.12.2026 14:15",
-"status": "full",
+"status": "mind",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36214": {
@@ -566,7 +431,7 @@
 },
 "36216": {
 "when": "06.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36217": {
@@ -896,7 +761,7 @@
 },
 "36305": {
 "when": "11.12.2026 16:00",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36306": {
@@ -966,7 +831,7 @@
 },
 "36456": {
 "when": "12.12.2026 12:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36457": {
@@ -1311,7 +1176,7 @@
 },
 "36387": {
 "when": "18.12.2026 16:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36388": {
