@@ -1,49 +1,4 @@
 {
-"36479": {
-"when": "30.11.2026 15:30",
-"status": "wait",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36480": {
-"when": "30.11.2026 16:30",
-"status": "wait",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36476": {
-"when": "30.11.2026 17:00",
-"status": "full",
-"title": "(S) Beritt Schulpferd"
-},
-"36470": {
-"when": "30.11.2026 17:30",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36477": {
-"when": "30.11.2026 17:30",
-"status": "full",
-"title": "(S) Beritt Schulpferd"
-},
-"36469": {
-"when": "30.11.2026 18:00",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36137": {
-"when": "30.11.2026 18:30",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36138": {
-"when": "30.11.2026 19:00",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36472": {
-"when": "30.11.2026 19:30",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
 "36139": {
 "when": "01.12.2026 11:00",
 "status": "free",
@@ -137,7 +92,7 @@
 "36157": {
 "when": "02.12.2026 17:45",
 "status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36158": {
 "when": "02.12.2026 18:00",
@@ -261,7 +216,7 @@
 },
 "36183": {
 "when": "04.12.2026 16:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36184": {
@@ -347,7 +302,7 @@
 "36199": {
 "when": "05.12.2026 13:45",
 "status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36200": {
 "when": "05.12.2026 14:00",
@@ -417,7 +372,7 @@
 "36213": {
 "when": "06.12.2026 14:15",
 "status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36214": {
 "when": "06.12.2026 15:00",
@@ -516,7 +471,7 @@
 },
 "36256": {
 "when": "07.12.2026 19:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Einzelstunde"
 },
 "36257": {
@@ -1251,7 +1206,7 @@
 },
 "36402": {
 "when": "19.12.2026 13:00",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36403": {
