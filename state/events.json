@@ -1,74 +1,4 @@
 {
-"36139": {
-"when": "01.12.2026 11:00",
-"status": "free",
-"title": "(S+P) Hausfrauen Dressur"
-},
-"36140": {
-"when": "01.12.2026 12:00",
-"status": "wait",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36141": {
-"when": "01.12.2026 13:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36142": {
-"when": "01.12.2026 13:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36143": {
-"when": "01.12.2026 14:00",
-"status": "wait",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36144": {
-"when": "01.12.2026 16:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36145": {
-"when": "01.12.2026 17:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36146": {
-"when": "01.12.2026 17:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36147": {
-"when": "01.12.2026 18:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36148": {
-"when": "01.12.2026 18:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36149": {
-"when": "01.12.2026 18:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36150": {
-"when": "01.12.2026 19:00",
-"status": "mind",
-"title": "(S) Dressur 3 (Aufbau)"
-},
-"36151": {
-"when": "01.12.2026 19:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36152": {
-"when": "01.12.2026 19:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
 "36153": {
 "when": "02.12.2026 16:00",
 "status": "mind",
@@ -91,23 +21,38 @@
 },
 "36157": {
 "when": "02.12.2026 17:45",
-"status": "mind",
-"title": "(S) Longen- und Einzelstunden Anfänger"
+"status": "full",
+"title": "(S) Beritt Schulpferd"
 },
 "36158": {
 "when": "02.12.2026 18:00",
 "status": "wait",
 "title": "(P) Cavaletti und Springen"
 },
+"36485": {
+"when": "02.12.2026 18:15",
+"status": "full",
+"title": "(S) Beritt Schulpferd"
+},
 "36159": {
 "when": "02.12.2026 18:30",
 "status": "mind",
 "title": "(S+P) Einzelstunde"
 },
+"36486": {
+"when": "02.12.2026 18:45",
+"status": "full",
+"title": "(S) Beritt Schulpferd"
+},
 "36160": {
 "when": "02.12.2026 19:00",
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36487": {
+"when": "02.12.2026 19:00",
+"status": "full",
+"title": "Springen"
 },
 "36161": {
 "when": "02.12.2026 20:00",
@@ -131,7 +76,7 @@
 },
 "36165": {
 "when": "03.12.2026 12:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36166": {
@@ -141,7 +86,7 @@
 },
 "36167": {
 "when": "03.12.2026 13:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36168": {
@@ -171,7 +116,7 @@
 },
 "36173": {
 "when": "03.12.2026 19:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36174": {
@@ -181,7 +126,7 @@
 },
 "36175": {
 "when": "03.12.2026 20:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Dressur 2+3"
 },
 "36176": {
@@ -201,7 +146,7 @@
 },
 "36180": {
 "when": "04.12.2026 15:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36181": {
@@ -311,7 +256,7 @@
 },
 "36201": {
 "when": "05.12.2026 15:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36202": {
@@ -346,7 +291,7 @@
 },
 "36208": {
 "when": "06.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36209": {
@@ -464,6 +409,21 @@
 "status": "mind",
 "title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
 },
+"36482": {
+"when": "07.12.2026 17:30",
+"status": "mind",
+"title": "(P) Einzelstunde"
+},
+"36483": {
+"when": "07.12.2026 18:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36484": {
+"when": "07.12.2026 18:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
 "36254": {
 "when": "07.12.2026 19:00",
 "status": "wait",
@@ -471,12 +431,12 @@
 },
 "36256": {
 "when": "07.12.2026 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Einzelstunde"
 },
 "36257": {
 "when": "08.12.2026 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36258": {
@@ -546,7 +506,7 @@
 },
 "36271": {
 "when": "08.12.2026 20:15",
-"status": "mind",
+"status": "free",
 "title": "(P) Cavaletti und Springen"
 },
 "36272": {
@@ -806,7 +766,7 @@
 },
 "36318": {
 "when": "13.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36319": {
@@ -826,7 +786,7 @@
 },
 "36322": {
 "when": "13.12.2026 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36323": {
@@ -1051,7 +1011,7 @@
 },
 "36371": {
 "when": "17.12.2026 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36372": {
@@ -1126,7 +1086,7 @@
 },
 "36386": {
 "when": "18.12.2026 16:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36387": {
@@ -1251,7 +1211,7 @@
 },
 "36412": {
 "when": "20.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36413": {
