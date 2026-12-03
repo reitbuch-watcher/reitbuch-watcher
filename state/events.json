@@ -1,64 +1,4 @@
 {
-"36153": {
-"when": "02.12.2026 16:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36154": {
-"when": "02.12.2026 17:00",
-"status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
-"36155": {
-"when": "02.12.2026 17:00",
-"status": "wait",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36156": {
-"when": "02.12.2026 17:30",
-"status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
-"36157": {
-"when": "02.12.2026 17:45",
-"status": "full",
-"title": "(S) Beritt Schulpferd"
-},
-"36158": {
-"when": "02.12.2026 18:00",
-"status": "wait",
-"title": "(P) Cavaletti und Springen"
-},
-"36485": {
-"when": "02.12.2026 18:15",
-"status": "full",
-"title": "(S) Beritt Schulpferd"
-},
-"36159": {
-"when": "02.12.2026 18:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36486": {
-"when": "02.12.2026 18:45",
-"status": "full",
-"title": "(S) Beritt Schulpferd"
-},
-"36160": {
-"when": "02.12.2026 19:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36487": {
-"when": "02.12.2026 19:00",
-"status": "full",
-"title": "Springen"
-},
-"36161": {
-"when": "02.12.2026 20:00",
-"status": "free",
-"title": "(S+P) Stangentraining"
-},
 "36162": {
 "when": "03.12.2026 11:00",
 "status": "wait",
@@ -69,15 +9,10 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
-"36164": {
-"when": "03.12.2026 12:00",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
 "36165": {
-"when": "03.12.2026 12:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"when": "03.12.2026 12:15",
+"status": "full",
+"title": "(S) Longen- und Einzelstunden Anfänger nur durch Reitlehrer buchbar"
 },
 "36166": {
 "when": "03.12.2026 13:00",
@@ -88,11 +23,6 @@
 "when": "03.12.2026 13:30",
 "status": "mind",
 "title": "(S+P) Einzelstunde"
-},
-"36168": {
-"when": "03.12.2026 14:00",
-"status": "full",
-"title": "(S) Longen- und Einzelstunden Anfänger nur durch Reitlehrer buchbar"
 },
 "36169": {
 "when": "03.12.2026 17:00",
@@ -106,7 +36,7 @@
 },
 "36171": {
 "when": "03.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36172": {
@@ -126,7 +56,7 @@
 },
 "36175": {
 "when": "03.12.2026 20:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Dressur 2+3"
 },
 "36176": {
@@ -141,12 +71,12 @@
 },
 "36179": {
 "when": "04.12.2026 15:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36180": {
 "when": "04.12.2026 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36181": {
@@ -166,7 +96,7 @@
 },
 "36184": {
 "when": "04.12.2026 17:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36185": {
@@ -216,7 +146,7 @@
 },
 "36453": {
 "when": "04.12.2026 20:00",
-"status": "wait",
+"status": "mind",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36194": {
@@ -231,7 +161,7 @@
 },
 "36196": {
 "when": "05.12.2026 12:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36197": {
@@ -246,8 +176,8 @@
 },
 "36199": {
 "when": "05.12.2026 13:45",
-"status": "mind",
-"title": "(S) Longen- und Einzelstunden Anfänger"
+"status": "wait",
+"title": "(S+P) Einzelstunde"
 },
 "36200": {
 "when": "05.12.2026 14:00",
@@ -338,6 +268,11 @@
 "when": "06.12.2026 17:00",
 "status": "full",
 "title": "(S+P) Einzelstunde"
+},
+"36488": {
+"when": "06.12.2026 17:00",
+"status": "full",
+"title": "Üben Weihnachtsquadrille"
 },
 "36218": {
 "when": "06.12.2026 17:30",
@@ -461,7 +396,7 @@
 },
 "36262": {
 "when": "08.12.2026 16:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36263": {
@@ -506,7 +441,7 @@
 },
 "36271": {
 "when": "08.12.2026 20:15",
-"status": "free",
+"status": "mind",
 "title": "(P) Cavaletti und Springen"
 },
 "36272": {
@@ -571,7 +506,7 @@
 },
 "36284": {
 "when": "09.12.2026 20:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36285": {
@@ -631,8 +566,8 @@
 },
 "36296": {
 "when": "10.12.2026 19:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(P) Einzelstunde"
 },
 "36297": {
 "when": "10.12.2026 19:30",
@@ -651,7 +586,7 @@
 },
 "36300": {
 "when": "11.12.2026 15:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36301": {
@@ -936,7 +871,7 @@
 },
 "36356": {
 "when": "15.12.2026 19:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36357": {
@@ -981,7 +916,7 @@
 },
 "36365": {
 "when": "16.12.2026 20:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36366": {
