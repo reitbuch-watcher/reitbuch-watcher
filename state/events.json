@@ -1,64 +1,4 @@
 {
-"36162": {
-"when": "03.12.2026 11:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36163": {
-"when": "03.12.2026 11:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36165": {
-"when": "03.12.2026 12:15",
-"status": "full",
-"title": "(S) Longen- und Einzelstunden Anfänger nur durch Reitlehrer buchbar"
-},
-"36166": {
-"when": "03.12.2026 13:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36167": {
-"when": "03.12.2026 13:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36169": {
-"when": "03.12.2026 17:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36170": {
-"when": "03.12.2026 17:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36171": {
-"when": "03.12.2026 18:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36172": {
-"when": "03.12.2026 19:00",
-"status": "wait",
-"title": "(S+P) Springen"
-},
-"36173": {
-"when": "03.12.2026 19:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36174": {
-"when": "03.12.2026 19:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36175": {
-"when": "03.12.2026 20:00",
-"status": "free",
-"title": "(S+P) Dressur 2+3"
-},
 "36176": {
 "when": "04.12.2026 11:00",
 "status": "free",
@@ -124,30 +64,20 @@
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
-"36190": {
-"when": "04.12.2026 18:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
 "36191": {
 "when": "04.12.2026 18:30",
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36192": {
-"when": "04.12.2026 19:00",
-"status": "free",
+"when": "04.12.2026 18:30",
+"status": "wait",
 "title": "(S+P) Dressur 2+3"
 },
 "36193": {
 "when": "04.12.2026 19:00",
 "status": "full",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36453": {
-"when": "04.12.2026 20:00",
-"status": "mind",
-"title": "Beritt mit Vor- und Nachbereitung"
 },
 "36194": {
 "when": "05.12.2026 10:00",
@@ -191,7 +121,7 @@
 },
 "36202": {
 "when": "05.12.2026 16:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36203": {
@@ -231,7 +161,7 @@
 },
 "36210": {
 "when": "06.12.2026 12:30",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36211": {
@@ -426,7 +356,7 @@
 },
 "36268": {
 "when": "08.12.2026 19:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36269": {
@@ -561,7 +491,7 @@
 },
 "36295": {
 "when": "10.12.2026 19:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Springen"
 },
 "36296": {
@@ -901,7 +831,7 @@
 },
 "36362": {
 "when": "16.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(P) Cavaletti und Springen"
 },
 "36363": {
