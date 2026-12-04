@@ -1,7 +1,7 @@
 {
 "36176": {
 "when": "04.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Hausfrauen Stangentraining"
 },
 "36178": {
@@ -108,11 +108,6 @@
 "when": "05.12.2026 13:45",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
-},
-"36200": {
-"when": "05.12.2026 14:00",
-"status": "mind",
-"title": "(P) Springen"
 },
 "36201": {
 "when": "05.12.2026 15:00",
@@ -501,7 +496,7 @@
 },
 "36297": {
 "when": "10.12.2026 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36298": {
@@ -801,7 +796,7 @@
 },
 "36356": {
 "when": "15.12.2026 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36357": {
