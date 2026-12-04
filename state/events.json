@@ -6,77 +6,77 @@
 },
 "36178": {
 "when": "04.12.2026 15:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36179": {
 "when": "04.12.2026 15:30",
-"status": "mind",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36180": {
 "when": "04.12.2026 15:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36181": {
 "when": "04.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36182": {
 "when": "04.12.2026 16:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36183": {
 "when": "04.12.2026 16:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36184": {
 "when": "04.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36185": {
 "when": "04.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36186": {
 "when": "04.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36187": {
 "when": "04.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36188": {
 "when": "04.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36189": {
 "when": "04.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36191": {
 "when": "04.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36192": {
 "when": "04.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Dressur 2+3"
 },
 "36193": {
 "when": "04.12.2026 19:00",
-"status": "full",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36194": {
@@ -171,7 +171,7 @@
 },
 "36213": {
 "when": "06.12.2026 14:15",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36214": {
@@ -181,7 +181,7 @@
 },
 "36215": {
 "when": "06.12.2026 15:30",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36216": {
@@ -756,7 +756,7 @@
 },
 "36348": {
 "when": "15.12.2026 16:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36349": {
@@ -826,7 +826,7 @@
 },
 "36362": {
 "when": "16.12.2026 18:00",
-"status": "free",
+"status": "wait",
 "title": "(P) Cavaletti und Springen"
 },
 "36363": {
@@ -936,7 +936,7 @@
 },
 "36384": {
 "when": "18.12.2026 15:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36385": {
@@ -1041,7 +1041,7 @@
 },
 "36406": {
 "when": "19.12.2026 16:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Cavaletti"
 },
 "36407": {
