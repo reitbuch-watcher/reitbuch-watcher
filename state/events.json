@@ -26,37 +26,37 @@
 },
 "36199": {
 "when": "05.12.2026 13:45",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36201": {
 "when": "05.12.2026 15:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Stangentraining"
 },
 "36202": {
 "when": "05.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Cavaletti"
 },
 "36203": {
 "when": "05.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Springen"
 },
 "36204": {
 "when": "05.12.2026 18:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36205": {
 "when": "05.12.2026 19:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36206": {
 "when": "05.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36207": {
@@ -129,6 +129,11 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
+"36490": {
+"when": "06.12.2026 19:00",
+"status": "free",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
+},
 "36220": {
 "when": "06.12.2026 20:00",
 "status": "mind",
@@ -164,6 +169,11 @@
 "status": "mind",
 "title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
 },
+"36230": {
+"when": "06.12.2026 20:00",
+"status": "free",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
+},
 "36227": {
 "when": "06.12.2026 21:00",
 "status": "mind",
@@ -179,15 +189,15 @@
 "status": "mind",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
-"36230": {
-"when": "06.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
 "36231": {
 "when": "06.12.2026 21:00",
 "status": "mind",
 "title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
+},
+"36489": {
+"when": "06.12.2026 21:00",
+"status": "free",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36482": {
 "when": "07.12.2026 17:30",
