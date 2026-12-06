@@ -1,92 +1,32 @@
 {
-"36194": {
-"when": "05.12.2026 10:00",
-"status": "resv",
-"title": "(S) Dressur 1 (Anfänger)"
-},
-"36195": {
-"when": "05.12.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36196": {
-"when": "05.12.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36197": {
-"when": "05.12.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36198": {
-"when": "05.12.2026 13:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36199": {
-"when": "05.12.2026 13:45",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36201": {
-"when": "05.12.2026 15:00",
-"status": "resv",
-"title": "(S+P) Stangentraining"
-},
-"36202": {
-"when": "05.12.2026 16:00",
-"status": "resv",
-"title": "(S+P) Cavaletti"
-},
-"36203": {
-"when": "05.12.2026 17:00",
-"status": "resv",
-"title": "(S+P) Springen"
-},
-"36204": {
-"when": "05.12.2026 18:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36205": {
-"when": "05.12.2026 19:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36206": {
-"when": "05.12.2026 20:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
 "36207": {
 "when": "06.12.2026 10:00",
-"status": "wait",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36208": {
 "when": "06.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36209": {
 "when": "06.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36210": {
 "when": "06.12.2026 12:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36211": {
 "when": "06.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36212": {
 "when": "06.12.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36213": {
@@ -426,7 +366,7 @@
 },
 "36297": {
 "when": "10.12.2026 19:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36298": {
@@ -751,7 +691,7 @@
 },
 "36361": {
 "when": "16.12.2026 17:45",
-"status": "mind",
+"status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36362": {
@@ -971,7 +911,7 @@
 },
 "36406": {
 "when": "19.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36407": {
@@ -1118,5 +1058,10 @@
 "when": "20.12.2026 21:00",
 "status": "mind",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
+},
+"36491": {
+"when": "26.12.2026 14:00",
+"status": "full",
+"title": "Springen"
 }
 }
