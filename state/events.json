@@ -31,112 +31,112 @@
 },
 "36213": {
 "when": "06.12.2026 14:15",
-"status": "wait",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36214": {
 "when": "06.12.2026 15:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Longe"
 },
 "36215": {
 "when": "06.12.2026 15:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36216": {
 "when": "06.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36217": {
 "when": "06.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36488": {
 "when": "06.12.2026 17:00",
-"status": "full",
+"status": "resv",
 "title": "Üben Weihnachtsquadrille"
 },
 "36218": {
 "when": "06.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36219": {
 "when": "06.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36490": {
 "when": "06.12.2026 19:00",
-"status": "free",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36220": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
 },
 "36221": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
 },
 "36222": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
 },
 "36223": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
 },
 "36224": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
 },
 "36225": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
 },
 "36226": {
 "when": "06.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
 },
 "36230": {
 "when": "06.12.2026 20:00",
-"status": "free",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36227": {
 "when": "06.12.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
 },
 "36228": {
 "when": "06.12.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
 },
 "36229": {
 "when": "06.12.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
 "36231": {
 "when": "06.12.2026 21:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
 },
 "36489": {
 "when": "06.12.2026 21:00",
-"status": "free",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
 },
 "36482": {
@@ -336,8 +336,8 @@
 },
 "36291": {
 "when": "10.12.2026 14:00",
-"status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"status": "full",
+"title": "(S) Longen- und Einzelstunden Anfänger nur durch Reitlehrer buchbar"
 },
 "36292": {
 "when": "10.12.2026 17:00",
@@ -771,8 +771,8 @@
 },
 "36377": {
 "when": "17.12.2026 19:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
+"status": "mind",
+"title": "(P) Einzelstunde"
 },
 "36378": {
 "when": "17.12.2026 19:30",
