@@ -1,32 +1,32 @@
 {
 "36272": {
 "when": "09.12.2026 16:00",
-"status": "full",
+"status": "resv",
 "title": "(S) Beritt Schulpferd"
 },
 "36273": {
 "when": "09.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36274": {
 "when": "09.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36275": {
 "when": "09.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36276": {
 "when": "09.12.2026 17:45",
-"status": "full",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36278": {
 "when": "09.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36279": {
@@ -106,7 +106,7 @@
 },
 "36294": {
 "when": "10.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36295": {
@@ -126,7 +126,7 @@
 },
 "36298": {
 "when": "10.12.2026 20:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Dressur 2+3"
 },
 "36299": {
@@ -171,7 +171,7 @@
 },
 "36316": {
 "when": "11.12.2026 19:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Dressur 2+3"
 },
 "36454": {
@@ -506,7 +506,7 @@
 },
 "36384": {
 "when": "18.12.2026 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36385": {
@@ -521,7 +521,7 @@
 },
 "36387": {
 "when": "18.12.2026 16:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36388": {
@@ -541,7 +541,7 @@
 },
 "36391": {
 "when": "18.12.2026 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36392": {
@@ -576,7 +576,7 @@
 },
 "36398": {
 "when": "19.12.2026 10:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 1 (Anfänger)"
 },
 "36399": {
@@ -759,9 +759,14 @@
 "status": "mind",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
-"36491": {
+"36496": {
 "when": "26.12.2026 14:00",
-"status": "full",
-"title": "Springen"
+"status": "mind",
+"title": "(S+P) Cavaletti"
+},
+"36495": {
+"when": "26.12.2026 15:00",
+"status": "wait",
+"title": "(S+P) Springen"
 }
 }
