@@ -1,64 +1,4 @@
 {
-"36272": {
-"when": "09.12.2026 16:00",
-"status": "resv",
-"title": "(S) Beritt Schulpferd"
-},
-"36273": {
-"when": "09.12.2026 17:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36274": {
-"when": "09.12.2026 17:00",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36275": {
-"when": "09.12.2026 17:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36276": {
-"when": "09.12.2026 17:45",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36278": {
-"when": "09.12.2026 18:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36279": {
-"when": "09.12.2026 18:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36280": {
-"when": "09.12.2026 18:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36281": {
-"when": "09.12.2026 19:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36282": {
-"when": "09.12.2026 19:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36283": {
-"when": "09.12.2026 19:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36284": {
-"when": "09.12.2026 20:00",
-"status": "free",
-"title": "(S+P) Stangentraining"
-},
 "36285": {
 "when": "10.12.2026 11:00",
 "status": "wait",
@@ -124,11 +64,6 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
-"36298": {
-"when": "10.12.2026 20:00",
-"status": "free",
-"title": "(S+P) Dressur 2+3"
-},
 "36299": {
 "when": "11.12.2026 11:00",
 "status": "free",
@@ -146,7 +81,7 @@
 },
 "36304": {
 "when": "11.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36307": {
@@ -611,12 +546,12 @@
 },
 "36406": {
 "when": "19.12.2026 16:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Cavaletti"
 },
 "36407": {
 "when": "19.12.2026 17:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Springen"
 },
 "36408": {
@@ -686,7 +621,7 @@
 },
 "36421": {
 "when": "20.12.2026 17:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36422": {
@@ -696,7 +631,7 @@
 },
 "36423": {
 "when": "20.12.2026 18:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36424": {
@@ -761,7 +696,7 @@
 },
 "36496": {
 "when": "26.12.2026 14:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
