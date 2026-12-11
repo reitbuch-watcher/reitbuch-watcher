@@ -1,42 +1,42 @@
 {
 "36299": {
 "when": "11.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Hausfrauen Stangentraining"
 },
 "36300": {
 "when": "11.12.2026 15:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36302": {
 "when": "11.12.2026 15:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36304": {
 "when": "11.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36307": {
 "when": "11.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36309": {
 "when": "11.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36313": {
 "when": "11.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36316": {
 "when": "11.12.2026 18:30",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Dressur 2+3"
 },
 "36454": {
@@ -94,20 +94,20 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
-"36321": {
-"when": "13.12.2026 13:00",
-"status": "mind",
-"title": "(S+P) Longe"
-},
 "36322": {
-"when": "13.12.2026 13:30",
+"when": "13.12.2026 13:00",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36323": {
+"when": "13.12.2026 13:30",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36321": {
 "when": "13.12.2026 14:15",
 "status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"title": "(S+P) Einzelstunde"
 },
 "36325": {
 "when": "13.12.2026 16:00",
@@ -174,6 +174,16 @@
 "status": "mind",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
+"36508": {
+"when": "14.12.2026 19:00",
+"status": "mind",
+"title": "(P) Einzelstunde"
+},
+"36507": {
+"when": "14.12.2026 19:30",
+"status": "mind",
+"title": "(P) Einzelstunde"
+},
 "36343": {
 "when": "15.12.2026 11:00",
 "status": "free",
@@ -196,7 +206,7 @@
 },
 "36347": {
 "when": "15.12.2026 14:00",
-"status": "wait",
+"status": "mind",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36348": {
@@ -321,17 +331,27 @@
 },
 "36372": {
 "when": "17.12.2026 14:00",
-"status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"status": "wait",
+"title": "Beritt mit Vor- und Nachbereitung"
 },
 "36373": {
 "when": "17.12.2026 17:00",
 "status": "full",
 "title": "(S+P) Einzelstunde"
 },
+"36509": {
+"when": "17.12.2026 17:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
 "36374": {
 "when": "17.12.2026 17:30",
 "status": "full",
+"title": "(S+P) Einzelstunde"
+},
+"36510": {
+"when": "17.12.2026 17:30",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36375": {
@@ -349,6 +369,11 @@
 "status": "mind",
 "title": "(P) Einzelstunde"
 },
+"36511": {
+"when": "17.12.2026 19:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
 "36378": {
 "when": "17.12.2026 19:30",
 "status": "wait",
@@ -363,11 +388,6 @@
 "when": "18.12.2026 11:00",
 "status": "free",
 "title": "(S+P) Hausfrauen Stangentraining"
-},
-"36381": {
-"when": "18.12.2026 15:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
 },
 "36382": {
 "when": "18.12.2026 15:00",
@@ -421,7 +441,7 @@
 },
 "36392": {
 "when": "18.12.2026 18:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36393": {
@@ -451,7 +471,7 @@
 },
 "36398": {
 "when": "19.12.2026 10:00",
-"status": "free",
+"status": "wait",
 "title": "(S) Dressur 1 (Anfänger)"
 },
 "36399": {
@@ -476,7 +496,7 @@
 },
 "36403": {
 "when": "19.12.2026 13:45",
-"status": "mind",
+"status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36405": {
@@ -486,7 +506,7 @@
 },
 "36406": {
 "when": "19.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36407": {
@@ -511,7 +531,7 @@
 },
 "36411": {
 "when": "20.12.2026 10:00",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36412": {
@@ -556,7 +576,7 @@
 },
 "36420": {
 "when": "20.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36421": {
@@ -654,13 +674,28 @@
 "status": "mind",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
-"36496": {
+"36512": {
+"when": "24.12.2026 11:00",
+"status": "mind",
+"title": "(S) Freies Reiten"
+},
+"36513": {
+"when": "25.12.2026 14:00",
+"status": "mind",
+"title": "(S) Freies Reiten"
+},
+"36514": {
 "when": "26.12.2026 14:00",
+"status": "mind",
+"title": "(S) Freies Reiten"
+},
+"36496": {
+"when": "26.12.2026 15:00",
 "status": "wait",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
-"when": "26.12.2026 15:00",
+"when": "26.12.2026 16:00",
 "status": "wait",
 "title": "(S+P) Springen"
 }
