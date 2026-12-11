@@ -1,69 +1,4 @@
 {
-"36285": {
-"when": "10.12.2026 11:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36286": {
-"when": "10.12.2026 11:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36287": {
-"when": "10.12.2026 12:00",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36288": {
-"when": "10.12.2026 12:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36289": {
-"when": "10.12.2026 13:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36290": {
-"when": "10.12.2026 13:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36291": {
-"when": "10.12.2026 14:00",
-"status": "full",
-"title": "(S) Longen- und Einzelstunden Anfänger nur durch Reitlehrer buchbar"
-},
-"36292": {
-"when": "10.12.2026 17:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36293": {
-"when": "10.12.2026 17:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36294": {
-"when": "10.12.2026 18:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36295": {
-"when": "10.12.2026 19:00",
-"status": "wait",
-"title": "(S+P) Springen"
-},
-"36296": {
-"when": "10.12.2026 19:00",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36297": {
-"when": "10.12.2026 19:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
 "36299": {
 "when": "11.12.2026 11:00",
 "status": "free",
@@ -94,19 +29,14 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
-"36311": {
-"when": "11.12.2026 18:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
 "36313": {
-"when": "11.12.2026 18:30",
+"when": "11.12.2026 18:00",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36316": {
-"when": "11.12.2026 19:00",
-"status": "mind",
+"when": "11.12.2026 18:30",
+"status": "free",
 "title": "(S+P) Dressur 2+3"
 },
 "36454": {
@@ -133,6 +63,16 @@
 "when": "12.12.2026 13:00",
 "status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36498": {
+"when": "12.12.2026 14:00",
+"status": "full",
+"title": "Weihnachtsfeier Neue Halle"
+},
+"36499": {
+"when": "12.12.2026 15:00",
+"status": "full",
+"title": "Weihnachtsfeier Alte Halle"
 },
 "36317": {
 "when": "13.12.2026 10:00",
@@ -261,7 +201,7 @@
 },
 "36348": {
 "when": "15.12.2026 16:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36349": {
@@ -339,10 +279,10 @@
 "status": "wait",
 "title": "(S+P) Einzelstunde"
 },
-"36364": {
+"36497": {
 "when": "16.12.2026 19:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+"status": "free",
+"title": "(S+P) Stangentraining"
 },
 "36365": {
 "when": "16.12.2026 20:00",
@@ -386,12 +326,12 @@
 },
 "36373": {
 "when": "17.12.2026 17:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36374": {
 "when": "17.12.2026 17:30",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36375": {
@@ -436,7 +376,7 @@
 },
 "36383": {
 "when": "18.12.2026 15:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36384": {
@@ -694,9 +634,29 @@
 "status": "mind",
 "title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 },
+"36500": {
+"when": "21.12.2026 17:00",
+"status": "wait",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36501": {
+"when": "21.12.2026 17:45",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36502": {
+"when": "21.12.2026 18:30",
+"status": "wait",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36503": {
+"when": "21.12.2026 19:15",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
 "36496": {
 "when": "26.12.2026 14:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
