@@ -1,39 +1,4 @@
 {
-"36454": {
-"when": "12.12.2026 10:00",
-"status": "resv",
-"title": "(S) Dressur 1 (Anfänger)"
-},
-"36455": {
-"when": "12.12.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36456": {
-"when": "12.12.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36457": {
-"when": "12.12.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36458": {
-"when": "12.12.2026 13:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36498": {
-"when": "12.12.2026 14:00",
-"status": "resv",
-"title": "Weihnachtsfeier Neue Halle"
-},
-"36499": {
-"when": "12.12.2026 15:00",
-"status": "resv",
-"title": "Weihnachtsfeier Alte Halle"
-},
 "36317": {
 "when": "13.12.2026 10:00",
 "status": "full",
@@ -146,7 +111,7 @@
 },
 "36343": {
 "when": "15.12.2026 11:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36344": {
@@ -311,7 +276,7 @@
 },
 "36510": {
 "when": "17.12.2026 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36375": {
@@ -786,7 +751,7 @@
 },
 "36549": {
 "when": "23.12.2026 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36550": {
@@ -941,7 +906,7 @@
 },
 "36575": {
 "when": "28.12.2026 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36576": {
@@ -1026,7 +991,7 @@
 },
 "36592": {
 "when": "29.12.2026 18:00",
-"status": "wait",
+"status": "full",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36593": {
@@ -1201,7 +1166,7 @@
 },
 "36620": {
 "when": "03.01.2027 13:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36621": {
@@ -1391,7 +1356,7 @@
 },
 "36658": {
 "when": "05.01.2027 18:00",
-"status": "wait",
+"status": "full",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36659": {
@@ -1556,7 +1521,7 @@
 },
 "36691": {
 "when": "08.01.2027 18:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36692": {
