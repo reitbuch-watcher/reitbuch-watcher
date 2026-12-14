@@ -1,17 +1,17 @@
 {
 "36508": {
 "when": "14.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36507": {
 "when": "14.12.2026 19:30",
-"status": "mind",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36343": {
 "when": "15.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36344": {
@@ -56,7 +56,7 @@
 },
 "36351": {
 "when": "15.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36353": {
@@ -106,7 +106,7 @@
 },
 "36362": {
 "when": "16.12.2026 18:00",
-"status": "free",
+"status": "wait",
 "title": "(P) Cavaletti und Springen"
 },
 "36363": {
@@ -171,7 +171,7 @@
 },
 "36375": {
 "when": "17.12.2026 18:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36376": {
@@ -281,7 +281,7 @@
 },
 "36850": {
 "when": "18.12.2026 19:30",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Cavaletti 1 (Grundlagen)"
 },
 "36398": {
@@ -531,7 +531,7 @@
 },
 "36527": {
 "when": "22.12.2026 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36528": {
@@ -621,7 +621,7 @@
 },
 "36545": {
 "when": "23.12.2026 18:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36546": {
@@ -701,7 +701,7 @@
 },
 "36556": {
 "when": "27.12.2026 13:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36557": {
@@ -981,8 +981,8 @@
 },
 "36846": {
 "when": "01.01.2027 14:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(S+P) Longe"
 },
 "36842": {
 "when": "01.01.2027 15:00",
@@ -1071,7 +1071,7 @@
 },
 "36617": {
 "when": "03.01.2027 11:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36618": {
@@ -1426,7 +1426,7 @@
 },
 "36688": {
 "when": "08.01.2027 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36689": {
@@ -1471,7 +1471,7 @@
 },
 "36697": {
 "when": "09.01.2027 10:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 1 (Anfänger)"
 },
 "36698": {
@@ -1481,8 +1481,8 @@
 },
 "36699": {
 "when": "09.01.2027 12:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(S+P) Longe"
 },
 "36700": {
 "when": "09.01.2027 12:30",
@@ -1811,7 +1811,7 @@
 },
 "36765": {
 "when": "13.01.2027 18:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36766": {
@@ -1831,7 +1831,7 @@
 },
 "36769": {
 "when": "13.01.2027 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36770": {
@@ -1846,7 +1846,7 @@
 },
 "36772": {
 "when": "14.01.2027 11:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36773": {
@@ -1886,21 +1886,6 @@
 },
 "36780": {
 "when": "14.01.2027 18:00",
-"status": "mind",
-"title": "(S+P) Springen"
-},
-"36781": {
-"when": "14.01.2027 18:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36782": {
-"when": "14.01.2027 18:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36783": {
-"when": "14.01.2027 19:00",
 "status": "mind",
 "title": "(S+P) Springen"
 }
