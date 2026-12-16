@@ -166,7 +166,7 @@
 },
 "36391": {
 "when": "18.12.2026 17:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36392": {
@@ -211,7 +211,7 @@
 },
 "36400": {
 "when": "19.12.2026 12:00",
-"status": "full",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36401": {
@@ -391,7 +391,7 @@
 },
 "36516": {
 "when": "21.12.2026 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Einzelstunde"
 },
 "36501": {
@@ -536,8 +536,8 @@
 },
 "36545": {
 "when": "23.12.2026 18:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(S+P) Longe"
 },
 "36546": {
 "when": "23.12.2026 18:30",
@@ -1221,7 +1221,7 @@
 },
 "36660": {
 "when": "05.01.2027 19:00",
-"status": "free",
+"status": "wait",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36661": {
