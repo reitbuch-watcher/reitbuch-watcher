@@ -1,47 +1,47 @@
 {
 "36358": {
 "when": "16.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36359": {
 "when": "16.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36971": {
 "when": "16.12.2026 17:00",
-"status": "full",
+"status": "resv",
 "title": "(S) Beritt Schulpferd"
 },
 "36360": {
 "when": "16.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36361": {
 "when": "16.12.2026 17:45",
-"status": "full",
+"status": "resv",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36362": {
 "when": "16.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Cavaletti und Springen"
 },
 "36363": {
 "when": "16.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36497": {
 "when": "16.12.2026 19:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Stangentraining"
 },
 "36365": {
 "when": "16.12.2026 20:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Stangentraining"
 },
 "36366": {
@@ -421,7 +421,7 @@
 },
 "36503": {
 "when": "21.12.2026 19:15",
-"status": "mind",
+"status": "wait",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
 "36523": {
@@ -1903,20 +1903,5 @@
 "when": "15.01.2027 17:00",
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36797": {
-"when": "15.01.2027 17:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36798": {
-"when": "15.01.2027 17:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36799": {
-"when": "15.01.2027 18:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
 }
 }
