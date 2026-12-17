@@ -1,52 +1,7 @@
 {
-"36358": {
-"when": "16.12.2026 17:00",
-"status": "resv",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
-"36359": {
-"when": "16.12.2026 17:00",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36971": {
-"when": "16.12.2026 17:00",
-"status": "resv",
-"title": "(S) Beritt Schulpferd"
-},
-"36360": {
-"when": "16.12.2026 17:30",
-"status": "resv",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
-"36361": {
-"when": "16.12.2026 17:45",
-"status": "resv",
-"title": "(S) Schnupper-Reitstunde"
-},
-"36362": {
-"when": "16.12.2026 18:00",
-"status": "resv",
-"title": "(P) Cavaletti und Springen"
-},
-"36363": {
-"when": "16.12.2026 18:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36497": {
-"when": "16.12.2026 19:00",
-"status": "resv",
-"title": "(S+P) Stangentraining"
-},
-"36365": {
-"when": "16.12.2026 20:00",
-"status": "resv",
-"title": "(S+P) Stangentraining"
-},
 "36366": {
 "when": "17.12.2026 11:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36367": {
@@ -91,7 +46,7 @@
 },
 "36375": {
 "when": "17.12.2026 18:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36376": {
@@ -121,23 +76,13 @@
 },
 "36382": {
 "when": "18.12.2026 15:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36383": {
-"when": "18.12.2026 15:30",
 "status": "mind",
-"title": "(S+P) Einzelstunde"
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36384": {
 "when": "18.12.2026 15:30",
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36385": {
-"when": "18.12.2026 16:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36386": {
 "when": "18.12.2026 16:00",
@@ -151,8 +96,8 @@
 },
 "36388": {
 "when": "18.12.2026 17:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "full",
+"title": "(S) Beritt Schulpferd"
 },
 "36389": {
 "when": "18.12.2026 17:00",
@@ -186,7 +131,7 @@
 },
 "36397": {
 "when": "18.12.2026 18:30",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Dressur 2+3"
 },
 "36396": {
@@ -231,7 +176,7 @@
 },
 "36405": {
 "when": "19.12.2026 15:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Stangentraining"
 },
 "36406": {
@@ -424,11 +369,6 @@
 "status": "wait",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
-"36523": {
-"when": "21.12.2026 19:30",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
 "36524": {
 "when": "22.12.2026 11:00",
 "status": "mind",
@@ -501,7 +441,7 @@
 },
 "36538": {
 "when": "22.12.2026 20:15",
-"status": "free",
+"status": "mind",
 "title": "(P) Cavaletti und Springen"
 },
 "36539": {
@@ -581,7 +521,7 @@
 },
 "36496": {
 "when": "26.12.2026 15:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
@@ -829,26 +769,6 @@
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
-"36598": {
-"when": "30.12.2026 17:00",
-"status": "wait",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36599": {
-"when": "30.12.2026 17:45",
-"status": "mind",
-"title": "(S) Schnupper-Reitstunde"
-},
-"36600": {
-"when": "30.12.2026 18:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36601": {
-"when": "30.12.2026 19:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
 "36602": {
 "when": "30.12.2026 20:00",
 "status": "free",
@@ -976,7 +896,7 @@
 },
 "36612": {
 "when": "02.01.2027 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Springen"
 },
 "36613": {
@@ -1041,7 +961,7 @@
 },
 "36624": {
 "when": "03.01.2027 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36625": {
@@ -1049,9 +969,9 @@
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
-"36626": {
+"36628": {
 "when": "03.01.2027 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36627": {
@@ -1059,10 +979,15 @@
 "status": "mind",
 "title": "(S+P) Einzelstunde"
 },
-"36628": {
-"when": "03.01.2027 18:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
+"36973": {
+"when": "03.01.2027 17:30",
+"status": "mind",
+"title": "(S+P) Stangentraining"
+},
+"36972": {
+"when": "03.01.2027 18:30",
+"status": "mind",
+"title": "(S+P) Cavaletti 1 (Grundlagen)"
 },
 "36629": {
 "when": "03.01.2027 20:00",
@@ -1356,7 +1281,7 @@
 },
 "36687": {
 "when": "08.01.2027 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36688": {
@@ -1876,7 +1801,7 @@
 },
 "36791": {
 "when": "15.01.2027 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36792": {
@@ -1903,5 +1828,75 @@
 "when": "15.01.2027 17:00",
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36797": {
+"when": "15.01.2027 17:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36798": {
+"when": "15.01.2027 17:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36799": {
+"when": "15.01.2027 18:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36800": {
+"when": "15.01.2027 18:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36801": {
+"when": "15.01.2027 18:30",
+"status": "wait",
+"title": "(S+P) Longe"
+},
+"36802": {
+"when": "15.01.2027 18:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36803": {
+"when": "15.01.2027 19:00",
+"status": "mind",
+"title": "(S+P) Dressur 2+3"
+},
+"36804": {
+"when": "15.01.2027 19:00",
+"status": "mind",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36805": {
+"when": "16.01.2027 10:00",
+"status": "wait",
+"title": "(S) Dressur 1 (Anfänger)"
+},
+"36806": {
+"when": "16.01.2027 11:00",
+"status": "free",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36807": {
+"when": "16.01.2027 12:00",
+"status": "wait",
+"title": "(S+P) Longe"
+},
+"36808": {
+"when": "16.01.2027 12:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36809": {
+"when": "16.01.2027 13:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36810": {
+"when": "16.01.2027 13:45",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
 }
 }
