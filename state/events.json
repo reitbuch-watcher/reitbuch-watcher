@@ -1,27 +1,27 @@
 {
 "36380": {
 "when": "18.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Hausfrauen Stangentraining"
 },
 "36382": {
 "when": "18.12.2026 15:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36384": {
 "when": "18.12.2026 15:30",
-"status": "mind",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36386": {
 "when": "18.12.2026 16:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36387": {
 "when": "18.12.2026 16:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36389": {
@@ -96,22 +96,22 @@
 },
 "36403": {
 "when": "19.12.2026 13:45",
-"status": "full",
-"title": "(S) Schnupper-Reitstunde"
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36406": {
+"when": "19.12.2026 14:00",
+"status": "free",
+"title": "(S+P) Cavaletti"
 },
 "36405": {
 "when": "19.12.2026 15:00",
 "status": "free",
 "title": "(S+P) Stangentraining"
 },
-"36406": {
-"when": "19.12.2026 16:00",
-"status": "free",
-"title": "(S+P) Cavaletti"
-},
 "36407": {
-"when": "19.12.2026 17:00",
-"status": "free",
+"when": "19.12.2026 16:00",
+"status": "wait",
 "title": "(S+P) Springen"
 },
 "36408": {
@@ -271,7 +271,7 @@
 },
 "36501": {
 "when": "21.12.2026 17:45",
-"status": "wait",
+"status": "mind",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
 "36502": {
@@ -392,7 +392,7 @@
 "36543": {
 "when": "23.12.2026 17:45",
 "status": "mind",
-"title": "(S) Schnupper-Reitstunde"
+"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36544": {
 "when": "23.12.2026 18:00",
@@ -491,7 +491,7 @@
 },
 "36557": {
 "when": "27.12.2026 14:15",
-"status": "mind",
+"status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36558": {
@@ -818,11 +818,6 @@
 "when": "02.01.2027 13:45",
 "status": "mind",
 "title": "(S) Schnupper-Reitstunde"
-},
-"36609": {
-"when": "02.01.2027 14:00",
-"status": "mind",
-"title": "(P) Springen"
 },
 "36610": {
 "when": "02.01.2027 15:00",
@@ -1321,7 +1316,7 @@
 },
 "36704": {
 "when": "09.01.2027 15:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36705": {
@@ -1833,10 +1828,5 @@
 "when": "16.01.2027 11:00",
 "status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36807": {
-"when": "16.01.2027 12:00",
-"status": "wait",
-"title": "(S+P) Longe"
 }
 }
