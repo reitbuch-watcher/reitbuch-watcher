@@ -41,17 +41,17 @@
 },
 "36407": {
 "when": "19.12.2026 16:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Springen"
 },
 "36408": {
 "when": "19.12.2026 18:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36409": {
 "when": "19.12.2026 19:00",
-"status": "mind",
+"status": "resv",
 "title": "(P) freies Springen (ohne Trainer)"
 },
 "36410": {
@@ -1141,7 +1141,7 @@
 },
 "36683": {
 "when": "08.01.2027 15:30",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Longe"
 },
 "36684": {
@@ -1161,7 +1161,7 @@
 },
 "36687": {
 "when": "08.01.2027 17:00",
-"status": "wait",
+"status": "full",
 "title": "(S+P) Einzelstunde"
 },
 "36688": {
@@ -1868,15 +1868,5 @@
 "when": "17.01.2027 18:00",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
-},
-"36830": {
-"when": "17.01.2027 20:00",
-"status": "mind",
-"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
-},
-"36831": {
-"when": "17.01.2027 20:00",
-"status": "mind",
-"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
 }
 }
