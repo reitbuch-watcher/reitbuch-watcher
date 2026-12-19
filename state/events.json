@@ -1,74 +1,4 @@
 {
-"36380": {
-"when": "18.12.2026 11:00",
-"status": "resv",
-"title": "(S+P) Hausfrauen Stangentraining"
-},
-"36382": {
-"when": "18.12.2026 15:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36384": {
-"when": "18.12.2026 15:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36386": {
-"when": "18.12.2026 16:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36387": {
-"when": "18.12.2026 16:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36389": {
-"when": "18.12.2026 17:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36390": {
-"when": "18.12.2026 17:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36391": {
-"when": "18.12.2026 17:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36392": {
-"when": "18.12.2026 18:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36393": {
-"when": "18.12.2026 18:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36395": {
-"when": "18.12.2026 18:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36397": {
-"when": "18.12.2026 18:30",
-"status": "free",
-"title": "(S+P) Dressur 2+3"
-},
-"36396": {
-"when": "18.12.2026 19:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36850": {
-"when": "18.12.2026 19:30",
-"status": "wait",
-"title": "(S+P) Cavaletti 1 (Grundlagen)"
-},
 "36398": {
 "when": "19.12.2026 10:00",
 "status": "wait",
@@ -446,7 +376,7 @@
 },
 "36496": {
 "when": "26.12.2026 15:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
@@ -621,7 +551,7 @@
 },
 "36583": {
 "when": "29.12.2026 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36584": {
@@ -721,7 +651,7 @@
 },
 "36851": {
 "when": "31.12.2026 12:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36854": {
@@ -901,7 +831,7 @@
 },
 "36625": {
 "when": "03.01.2027 16:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36628": {
@@ -911,7 +841,7 @@
 },
 "36627": {
 "when": "03.01.2027 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36973": {
@@ -921,8 +851,13 @@
 },
 "36972": {
 "when": "03.01.2027 18:30",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Cavaletti 1 (Grundlagen)"
+},
+"36977": {
+"when": "03.01.2027 19:30",
+"status": "mind",
+"title": "(P) Springen"
 },
 "36629": {
 "when": "03.01.2027 20:00",
@@ -1026,7 +961,7 @@
 },
 "36649": {
 "when": "05.01.2027 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36650": {
@@ -1401,7 +1336,7 @@
 },
 "36721": {
 "when": "10.01.2027 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36722": {
@@ -1516,7 +1451,7 @@
 },
 "36744": {
 "when": "12.01.2027 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36745": {
@@ -1721,7 +1656,7 @@
 },
 "36785": {
 "when": "14.01.2027 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36786": {
@@ -1736,7 +1671,7 @@
 },
 "36788": {
 "when": "15.01.2027 15:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36789": {
@@ -1828,5 +1763,125 @@
 "when": "16.01.2027 11:00",
 "status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36807": {
+"when": "16.01.2027 12:00",
+"status": "wait",
+"title": "(S+P) Longe"
+},
+"36808": {
+"when": "16.01.2027 12:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36809": {
+"when": "16.01.2027 13:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36810": {
+"when": "16.01.2027 13:45",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36812": {
+"when": "16.01.2027 15:00",
+"status": "mind",
+"title": "(S+P) Stangentraining"
+},
+"36813": {
+"when": "16.01.2027 16:00",
+"status": "mind",
+"title": "(S+P) Cavaletti"
+},
+"36814": {
+"when": "16.01.2027 17:00",
+"status": "free",
+"title": "(S+P) Springen"
+},
+"36815": {
+"when": "16.01.2027 18:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36816": {
+"when": "16.01.2027 19:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36817": {
+"when": "16.01.2027 20:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36818": {
+"when": "17.01.2027 10:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36819": {
+"when": "17.01.2027 11:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36820": {
+"when": "17.01.2027 12:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36821": {
+"when": "17.01.2027 12:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36822": {
+"when": "17.01.2027 13:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36823": {
+"when": "17.01.2027 13:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36824": {
+"when": "17.01.2027 14:15",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36825": {
+"when": "17.01.2027 15:00",
+"status": "mind",
+"title": "Unterricht: Umgang mit dem Pferd"
+},
+"36826": {
+"when": "17.01.2027 16:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36827": {
+"when": "17.01.2027 17:00",
+"status": "wait",
+"title": "(S+P) Longe"
+},
+"36828": {
+"when": "17.01.2027 17:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36829": {
+"when": "17.01.2027 18:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36830": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
+},
+"36831": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
 }
 }
