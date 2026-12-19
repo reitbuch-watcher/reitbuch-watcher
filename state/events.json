@@ -1,42 +1,42 @@
 {
 "36398": {
 "when": "19.12.2026 10:00",
-"status": "wait",
+"status": "resv",
 "title": "(S) Dressur 1 (Anfänger)"
 },
 "36399": {
 "when": "19.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36400": {
 "when": "19.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36401": {
 "when": "19.12.2026 12:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36402": {
 "when": "19.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36403": {
 "when": "19.12.2026 13:45",
-"status": "mind",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36406": {
 "when": "19.12.2026 14:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Cavaletti"
 },
 "36405": {
 "when": "19.12.2026 15:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Stangentraining"
 },
 "36407": {
@@ -66,7 +66,7 @@
 },
 "36412": {
 "when": "20.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36413": {
@@ -95,13 +95,8 @@
 "title": "(S+P) Einzelstunde"
 },
 "36418": {
-"when": "20.12.2026 15:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36419": {
 "when": "20.12.2026 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36420": {
@@ -266,7 +261,7 @@
 },
 "36532": {
 "when": "22.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36533": {
@@ -596,7 +591,7 @@
 },
 "36592": {
 "when": "29.12.2026 18:00",
-"status": "full",
+"status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36593": {
@@ -626,7 +621,7 @@
 },
 "36599": {
 "when": "30.12.2026 17:45",
-"status": "free",
+"status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36600": {
