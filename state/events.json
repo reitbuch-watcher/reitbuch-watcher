@@ -1,102 +1,42 @@
 {
-"36398": {
-"when": "19.12.2026 10:00",
-"status": "resv",
-"title": "(S) Dressur 1 (Anfänger)"
-},
-"36399": {
-"when": "19.12.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36400": {
-"when": "19.12.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36401": {
-"when": "19.12.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36402": {
-"when": "19.12.2026 13:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36403": {
-"when": "19.12.2026 13:45",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36406": {
-"when": "19.12.2026 14:00",
-"status": "resv",
-"title": "(S+P) Cavaletti"
-},
-"36405": {
-"when": "19.12.2026 15:00",
-"status": "resv",
-"title": "(S+P) Stangentraining"
-},
-"36407": {
-"when": "19.12.2026 16:00",
-"status": "resv",
-"title": "(S+P) Springen"
-},
-"36408": {
-"when": "19.12.2026 18:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36409": {
-"when": "19.12.2026 19:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
-"36410": {
-"when": "19.12.2026 20:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
 "36411": {
 "when": "20.12.2026 10:00",
-"status": "wait",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36412": {
 "when": "20.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36413": {
 "when": "20.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36414": {
 "when": "20.12.2026 12:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36415": {
 "when": "20.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36416": {
 "when": "20.12.2026 13:30",
-"status": "mind",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36417": {
 "when": "20.12.2026 14:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36418": {
 "when": "20.12.2026 15:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36420": {
@@ -220,7 +160,7 @@
 "title": "(P) Springtraining mit Patrick Kühn"
 },
 "36524": {
-"when": "22.12.2026 11:00",
+"when": "22.12.2026 11:15",
 "status": "mind",
 "title": "(S+P) Hausfrauen Dressur"
 },
@@ -291,7 +231,7 @@
 },
 "36538": {
 "when": "22.12.2026 20:15",
-"status": "free",
+"status": "wait",
 "title": "(P) Cavaletti und Springen"
 },
 "36539": {
@@ -504,30 +444,15 @@
 "status": "mind",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
 },
-"36575": {
-"when": "28.12.2026 17:30",
-"status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
 "36576": {
 "when": "28.12.2026 17:30",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
-"36577": {
-"when": "28.12.2026 18:00",
 "status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
+"title": "(P) Einzelstunde"
 },
 "36578": {
 "when": "28.12.2026 18:00",
 "status": "mind",
 "title": "(P) Einzelstunde"
-},
-"36579": {
-"when": "28.12.2026 18:30",
-"status": "wait",
-"title": "(P) Cavaletti und Springen"
 },
 "36580": {
 "when": "28.12.2026 18:30",
@@ -619,10 +544,20 @@
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
+"36981": {
+"when": "30.12.2026 17:00",
+"status": "mind",
+"title": "(P) Cav. + Springen / E + A"
+},
 "36599": {
 "when": "30.12.2026 17:45",
 "status": "full",
 "title": "(S) Schnupper-Reitstunde"
+},
+"36979": {
+"when": "30.12.2026 18:00",
+"status": "mind",
+"title": "(P) Springen >= A"
 },
 "36600": {
 "when": "30.12.2026 18:30",
@@ -636,7 +571,7 @@
 },
 "36602": {
 "when": "30.12.2026 20:00",
-"status": "free",
+"status": "mind",
 "title": "(S+P) Stangentraining"
 },
 "36864": {
@@ -751,7 +686,7 @@
 },
 "36611": {
 "when": "02.01.2027 16:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Cavaletti"
 },
 "36612": {
@@ -914,30 +849,15 @@
 "status": "mind",
 "title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
 },
-"36641": {
-"when": "04.01.2027 17:30",
-"status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
 "36642": {
 "when": "04.01.2027 17:30",
 "status": "wait",
 "title": "(P) Einzelstunde"
 },
-"36643": {
-"when": "04.01.2027 18:00",
-"status": "wait",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
 "36644": {
 "when": "04.01.2027 18:00",
 "status": "wait",
 "title": "(P) Einzelstunde"
-},
-"36645": {
-"when": "04.01.2027 18:30",
-"status": "mind",
-"title": "(P) Cavaletti und Springen"
 },
 "36646": {
 "when": "04.01.2027 18:30",
@@ -1256,7 +1176,7 @@
 },
 "36706": {
 "when": "09.01.2027 17:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Springen"
 },
 "36707": {
@@ -1576,7 +1496,7 @@
 },
 "36770": {
 "when": "13.01.2027 20:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36771": {
@@ -1771,7 +1691,7 @@
 },
 "36809": {
 "when": "16.01.2027 13:00",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36810": {
@@ -1826,7 +1746,7 @@
 },
 "36821": {
 "when": "17.01.2027 12:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36822": {
@@ -1863,5 +1783,70 @@
 "when": "17.01.2027 17:30",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
+},
+"36829": {
+"when": "17.01.2027 18:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36830": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
+},
+"36831": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
+},
+"36832": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
+},
+"36833": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
+},
+"36834": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
+},
+"36835": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
+},
+"36836": {
+"when": "17.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
+},
+"36837": {
+"when": "17.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
+},
+"36838": {
+"when": "17.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
+},
+"36839": {
+"when": "17.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
+},
+"36840": {
+"when": "17.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
+},
+"36841": {
+"when": "17.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
 }
 }
