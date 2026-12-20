@@ -41,57 +41,57 @@
 },
 "36420": {
 "when": "20.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36421": {
 "when": "20.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36422": {
 "when": "20.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36423": {
 "when": "20.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36424": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
 },
 "36425": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
 },
 "36426": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
 },
 "36427": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
 },
 "36428": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
 },
 "36429": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
 },
 "36430": {
 "when": "20.12.2026 20:00",
-"status": "mind",
+"status": "resv",
 "title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
 },
 "36431": {
@@ -143,16 +143,6 @@
 "when": "21.12.2026 18:30",
 "status": "wait",
 "title": "(P) Springtraining mit Patrick Kühn"
-},
-"36520": {
-"when": "21.12.2026 18:30",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36521": {
-"when": "21.12.2026 19:00",
-"status": "wait",
-"title": "(P) Einzelstunde"
 },
 "36503": {
 "when": "21.12.2026 19:15",
@@ -320,9 +310,9 @@
 "title": "(P) Springen"
 },
 "36970": {
-"when": "26.12.2026 17:30",
-"status": "full",
-"title": "Springen: Üben für 3-König (Zeitliche Absprache bitte mit Jaro)"
+"when": "26.12.2026 17:00",
+"status": "free",
+"title": "(P) freies Springen (ohne Trainer)"
 },
 "36551": {
 "when": "27.12.2026 10:00",
@@ -443,31 +433,6 @@
 "when": "27.12.2026 21:00",
 "status": "mind",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
-},
-"36576": {
-"when": "28.12.2026 17:30",
-"status": "wait",
-"title": "(P) Einzelstunde"
-},
-"36578": {
-"when": "28.12.2026 18:00",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
-"36580": {
-"when": "28.12.2026 18:30",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
-"36581": {
-"when": "28.12.2026 19:00",
-"status": "mind",
-"title": "(P) Einzelstunde"
-},
-"36582": {
-"when": "28.12.2026 19:30",
-"status": "mind",
-"title": "(P) Einzelstunde"
 },
 "36583": {
 "when": "29.12.2026 11:00",
@@ -1731,7 +1696,7 @@
 },
 "36818": {
 "when": "17.01.2027 10:00",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36819": {
