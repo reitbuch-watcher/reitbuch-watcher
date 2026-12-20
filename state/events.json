@@ -1,124 +1,4 @@
 {
-"36411": {
-"when": "20.12.2026 10:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36412": {
-"when": "20.12.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36413": {
-"when": "20.12.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36414": {
-"when": "20.12.2026 12:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36415": {
-"when": "20.12.2026 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36416": {
-"when": "20.12.2026 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36417": {
-"when": "20.12.2026 14:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36418": {
-"when": "20.12.2026 15:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36420": {
-"when": "20.12.2026 16:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36421": {
-"when": "20.12.2026 17:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36422": {
-"when": "20.12.2026 17:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36423": {
-"when": "20.12.2026 18:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36424": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
-},
-"36425": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
-},
-"36426": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
-},
-"36427": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
-},
-"36428": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
-},
-"36429": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
-},
-"36430": {
-"when": "20.12.2026 20:00",
-"status": "resv",
-"title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
-},
-"36431": {
-"when": "20.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
-"36432": {
-"when": "20.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
-},
-"36433": {
-"when": "20.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
-},
-"36434": {
-"when": "20.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
-},
-"36435": {
-"when": "20.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
-},
 "36516": {
 "when": "21.12.2026 14:30",
 "status": "wait",
@@ -130,14 +10,14 @@
 "title": "(P) Einzelstunde"
 },
 "36500": {
-"when": "21.12.2026 17:00",
+"when": "21.12.2026 17:15",
 "status": "wait",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
 "36501": {
-"when": "21.12.2026 17:45",
-"status": "mind",
-"title": "(P) Springtraining mit Patrick Kühn"
+"when": "21.12.2026 18:00",
+"status": "wait",
+"title": "(P) Springen Einzel Patrick Kühn"
 },
 "36502": {
 "when": "21.12.2026 18:30",
@@ -371,7 +251,7 @@
 },
 "36562": {
 "when": "27.12.2026 18:00",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36563": {
@@ -1813,5 +1693,210 @@
 "when": "17.01.2027 21:00",
 "status": "mind",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
+},
+"36868": {
+"when": "18.01.2027 17:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36870": {
+"when": "18.01.2027 18:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36872": {
+"when": "18.01.2027 18:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36873": {
+"when": "18.01.2027 19:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36874": {
+"when": "18.01.2027 19:30",
+"status": "mind",
+"title": "(P) Einzelstunde"
+},
+"36875": {
+"when": "19.01.2027 11:00",
+"status": "wait",
+"title": "(S+P) Hausfrauen Dressur"
+},
+"36876": {
+"when": "19.01.2027 12:00",
+"status": "mind",
+"title": "Beritt mit Vor- und Nachbereitung"
+},
+"36877": {
+"when": "19.01.2027 13:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36878": {
+"when": "19.01.2027 13:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36879": {
+"when": "19.01.2027 14:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36880": {
+"when": "19.01.2027 16:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36881": {
+"when": "19.01.2027 17:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36882": {
+"when": "19.01.2027 17:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36883": {
+"when": "19.01.2027 18:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36884": {
+"when": "19.01.2027 18:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36885": {
+"when": "19.01.2027 18:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36886": {
+"when": "19.01.2027 19:00",
+"status": "mind",
+"title": "(S) Dressur 3 (Aufbau)"
+},
+"36887": {
+"when": "19.01.2027 19:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36888": {
+"when": "19.01.2027 19:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36889": {
+"when": "20.01.2027 16:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36890": {
+"when": "20.01.2027 17:00",
+"status": "wait",
+"title": "Beritt mit Vor- und Nachbereitung"
+},
+"36982": {
+"when": "20.01.2027 17:00",
+"status": "mind",
+"title": "(P) Cav. + Springen / E + A"
+},
+"36891": {
+"when": "20.01.2027 17:45",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36980": {
+"when": "20.01.2027 18:00",
+"status": "mind",
+"title": "(P) Springen >= A"
+},
+"36892": {
+"when": "20.01.2027 18:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36893": {
+"when": "20.01.2027 19:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36894": {
+"when": "20.01.2027 20:00",
+"status": "mind",
+"title": "(S+P) Stangentraining"
+},
+"36895": {
+"when": "21.01.2027 11:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36896": {
+"when": "21.01.2027 11:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36897": {
+"when": "21.01.2027 12:00",
+"status": "mind",
+"title": "(P) Einzelstunde"
+},
+"36898": {
+"when": "21.01.2027 12:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36899": {
+"when": "21.01.2027 13:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36900": {
+"when": "21.01.2027 13:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36901": {
+"when": "21.01.2027 14:00",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36902": {
+"when": "21.01.2027 17:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36903": {
+"when": "21.01.2027 17:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36904": {
+"when": "21.01.2027 18:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36905": {
+"when": "21.01.2027 18:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
+"36906": {
+"when": "21.01.2027 18:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36907": {
+"when": "21.01.2027 19:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
+"36908": {
+"when": "21.01.2027 19:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
 }
 }
