@@ -71,7 +71,7 @@
 },
 "36532": {
 "when": "22.12.2026 18:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36533": {
@@ -86,7 +86,7 @@
 },
 "36535": {
 "when": "22.12.2026 19:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36536": {
@@ -101,7 +101,7 @@
 },
 "36538": {
 "when": "22.12.2026 20:15",
-"status": "wait",
+"status": "free",
 "title": "(P) Cavaletti und Springen"
 },
 "36539": {
@@ -251,7 +251,7 @@
 },
 "36562": {
 "when": "27.12.2026 18:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36563": {
@@ -311,7 +311,7 @@
 },
 "36574": {
 "when": "27.12.2026 21:00",
-"status": "mind",
+"status": "free",
 "title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
 },
 "36583": {
@@ -361,7 +361,7 @@
 },
 "36592": {
 "when": "29.12.2026 18:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36593": {
@@ -421,7 +421,7 @@
 },
 "36864": {
 "when": "31.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36851": {
@@ -876,7 +876,7 @@
 },
 "36677": {
 "when": "07.01.2027 19:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36678": {
@@ -1401,7 +1401,7 @@
 },
 "36782": {
 "when": "14.01.2027 18:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36783": {
