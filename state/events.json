@@ -1,79 +1,4 @@
 {
-"37090": {
-"when": "22.12.2026 11:15",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36525": {
-"when": "22.12.2026 12:00",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36526": {
-"when": "22.12.2026 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36527": {
-"when": "22.12.2026 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36528": {
-"when": "22.12.2026 14:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36529": {
-"when": "22.12.2026 16:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36530": {
-"when": "22.12.2026 17:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36531": {
-"when": "22.12.2026 17:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36532": {
-"when": "22.12.2026 18:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36533": {
-"when": "22.12.2026 18:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36534": {
-"when": "22.12.2026 18:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36535": {
-"when": "22.12.2026 19:00",
-"status": "free",
-"title": "(S) Dressur 3 (Aufbau)"
-},
-"36536": {
-"when": "22.12.2026 19:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36537": {
-"when": "22.12.2026 19:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36538": {
-"when": "22.12.2026 20:15",
-"status": "free",
-"title": "(P) Cavaletti und Springen"
-},
 "37092": {
 "when": "23.12.2026 11:00",
 "status": "wait",
@@ -581,7 +506,7 @@
 },
 "36625": {
 "when": "03.01.2027 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36628": {
@@ -1828,5 +1753,100 @@
 "when": "21.01.2027 13:00",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
+},
+"36900": {
+"when": "21.01.2027 13:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36901": {
+"when": "21.01.2027 14:00",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36902": {
+"when": "21.01.2027 17:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36903": {
+"when": "21.01.2027 17:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36904": {
+"when": "21.01.2027 18:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36905": {
+"when": "21.01.2027 18:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
+"36906": {
+"when": "21.01.2027 18:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36907": {
+"when": "21.01.2027 19:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
+"36908": {
+"when": "21.01.2027 19:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36909": {
+"when": "21.01.2027 19:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36910": {
+"when": "21.01.2027 20:00",
+"status": "mind",
+"title": "(S+P) Dressur 2+3"
+},
+"36911": {
+"when": "22.01.2027 11:00",
+"status": "mind",
+"title": "(S+P) Hausfrauen Stangentraining"
+},
+"36912": {
+"when": "22.01.2027 15:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36913": {
+"when": "22.01.2027 15:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36914": {
+"when": "22.01.2027 15:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36915": {
+"when": "22.01.2027 15:30",
+"status": "mind",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36916": {
+"when": "22.01.2027 16:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36917": {
+"when": "22.01.2027 16:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36918": {
+"when": "22.01.2027 16:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
 }
 }
