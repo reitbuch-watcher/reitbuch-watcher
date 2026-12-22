@@ -6,52 +6,52 @@
 },
 "36525": {
 "when": "22.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36526": {
 "when": "22.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36527": {
 "when": "22.12.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36528": {
 "when": "22.12.2026 14:00",
-"status": "wait",
+"status": "resv",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36529": {
 "when": "22.12.2026 16:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36530": {
 "when": "22.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36531": {
 "when": "22.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36532": {
 "when": "22.12.2026 18:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36533": {
 "when": "22.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36534": {
 "when": "22.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36535": {
@@ -74,10 +74,15 @@
 "status": "free",
 "title": "(P) Cavaletti und Springen"
 },
-"36539": {
-"when": "23.12.2026 16:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+"37092": {
+"when": "23.12.2026 11:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"37093": {
+"when": "23.12.2026 13:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
 },
 "36540": {
 "when": "23.12.2026 17:00",
@@ -491,7 +496,7 @@
 },
 "36608": {
 "when": "02.01.2027 13:45",
-"status": "mind",
+"status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36610": {
@@ -1236,7 +1241,7 @@
 },
 "36755": {
 "when": "12.01.2027 19:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36756": {
@@ -1436,7 +1441,7 @@
 },
 "36795": {
 "when": "15.01.2027 17:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36796": {
@@ -1822,41 +1827,6 @@
 "36899": {
 "when": "21.01.2027 13:00",
 "status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36900": {
-"when": "21.01.2027 13:30",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36901": {
-"when": "21.01.2027 14:00",
-"status": "mind",
-"title": "(S) Schnupper-Reitstunde"
-},
-"36902": {
-"when": "21.01.2027 17:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36903": {
-"when": "21.01.2027 17:30",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36904": {
-"when": "21.01.2027 18:00",
-"status": "wait",
-"title": "(S+P) Einzelstunde"
-},
-"36905": {
-"when": "21.01.2027 18:00",
-"status": "mind",
-"title": "(S+P) Springen"
-},
-"36906": {
-"when": "21.01.2027 18:30",
-"status": "mind",
 "title": "(S+P) Einzelstunde"
 }
 }
