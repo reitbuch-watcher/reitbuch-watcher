@@ -6,47 +6,47 @@
 },
 "37093": {
 "when": "23.12.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "37094": {
 "when": "23.12.2026 14:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36540": {
 "when": "23.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36541": {
 "when": "23.12.2026 17:00",
-"status": "wait",
+"status": "resv",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36542": {
 "when": "23.12.2026 17:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36543": {
 "when": "23.12.2026 17:45",
-"status": "full",
+"status": "resv",
 "title": "(S) Beritt Schulpferd"
 },
 "36544": {
 "when": "23.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36545": {
 "when": "23.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Longe"
 },
 "36546": {
 "when": "23.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36547": {
@@ -156,7 +156,7 @@
 },
 "36562": {
 "when": "27.12.2026 18:00",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36563": {
@@ -296,7 +296,7 @@
 },
 "36981": {
 "when": "30.12.2026 17:00",
-"status": "mind",
+"status": "free",
 "title": "(P) Cav. + Springen / E + A"
 },
 "36599": {
@@ -1837,16 +1837,6 @@
 "36915": {
 "when": "22.01.2027 15:30",
 "status": "mind",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36916": {
-"when": "22.01.2027 16:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36917": {
-"when": "22.01.2027 16:00",
-"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 }
 }
