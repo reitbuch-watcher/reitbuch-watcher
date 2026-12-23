@@ -1,11 +1,16 @@
 {
 "37092": {
 "when": "23.12.2026 11:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "37093": {
 "when": "23.12.2026 13:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"37094": {
+"when": "23.12.2026 14:00",
 "status": "wait",
 "title": "(P) Einzelstunde"
 },
@@ -116,12 +121,12 @@
 },
 "36555": {
 "when": "27.12.2026 13:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36556": {
 "when": "27.12.2026 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36557": {
@@ -141,12 +146,12 @@
 },
 "36560": {
 "when": "27.12.2026 17:00",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36561": {
 "when": "27.12.2026 17:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36562": {
@@ -1841,11 +1846,6 @@
 },
 "36917": {
 "when": "22.01.2027 16:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Anna-Lena Michalke"
-},
-"36918": {
-"when": "22.01.2027 16:30",
 "status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 }
