@@ -1,74 +1,4 @@
 {
-"37092": {
-"when": "23.12.2026 11:00",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"37093": {
-"when": "23.12.2026 13:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"37094": {
-"when": "23.12.2026 14:00",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36540": {
-"when": "23.12.2026 17:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36541": {
-"when": "23.12.2026 17:00",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36542": {
-"when": "23.12.2026 17:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36543": {
-"when": "23.12.2026 17:45",
-"status": "resv",
-"title": "(S) Beritt Schulpferd"
-},
-"36544": {
-"when": "23.12.2026 18:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36545": {
-"when": "23.12.2026 18:30",
-"status": "resv",
-"title": "(S+P) Longe"
-},
-"36546": {
-"when": "23.12.2026 18:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36547": {
-"when": "23.12.2026 19:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36548": {
-"when": "23.12.2026 19:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36549": {
-"when": "23.12.2026 19:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36550": {
-"when": "23.12.2026 20:00",
-"status": "free",
-"title": "(S+P) Stangentraining"
-},
 "36512": {
 "when": "24.12.2026 11:00",
 "status": "free",
@@ -806,7 +736,7 @@
 },
 "36682": {
 "when": "08.01.2027 15:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36683": {
@@ -1791,7 +1721,7 @@
 },
 "36906": {
 "when": "21.01.2027 18:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36907": {
@@ -1838,5 +1768,80 @@
 "when": "22.01.2027 15:30",
 "status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36916": {
+"when": "22.01.2027 16:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36917": {
+"when": "22.01.2027 16:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36918": {
+"when": "22.01.2027 16:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36919": {
+"when": "22.01.2027 17:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36920": {
+"when": "22.01.2027 17:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36921": {
+"when": "22.01.2027 17:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36922": {
+"when": "22.01.2027 17:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36923": {
+"when": "22.01.2027 18:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36924": {
+"when": "22.01.2027 18:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36925": {
+"when": "22.01.2027 18:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36926": {
+"when": "22.01.2027 18:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36927": {
+"when": "22.01.2027 19:00",
+"status": "mind",
+"title": "(P) Dressur-Einzel Anna-Lena Michalke"
+},
+"36928": {
+"when": "22.01.2027 19:00",
+"status": "mind",
+"title": "(S+P) Dressur 2+3"
+},
+"36929": {
+"when": "23.01.2027 10:00",
+"status": "wait",
+"title": "(S) Dressur 1 (Anfänger)"
+},
+"36930": {
+"when": "23.01.2027 11:00",
+"status": "free",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 }
 }
