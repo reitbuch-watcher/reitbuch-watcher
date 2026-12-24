@@ -1,7 +1,7 @@
 {
 "36512": {
 "when": "24.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Freies Reiten"
 },
 "36513": {
@@ -76,8 +76,8 @@
 },
 "36560": {
 "when": "27.12.2026 17:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(S+P) Longe"
 },
 "36561": {
 "when": "27.12.2026 17:30",
@@ -686,7 +686,7 @@
 },
 "36672": {
 "when": "07.01.2027 18:00",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36673": {
@@ -1206,7 +1206,7 @@
 },
 "36776": {
 "when": "14.01.2027 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36777": {
@@ -1601,7 +1601,7 @@
 },
 "36884": {
 "when": "19.01.2027 18:00",
-"status": "wait",
+"status": "full",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 },
 "36885": {
