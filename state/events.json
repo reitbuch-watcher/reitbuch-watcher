@@ -21,7 +21,7 @@
 },
 "36495": {
 "when": "26.12.2026 16:00",
-"status": "wait",
+"status": "free",
 "title": "(P) Springen"
 },
 "36970": {
@@ -36,7 +36,7 @@
 },
 "36552": {
 "when": "27.12.2026 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36553": {
@@ -46,7 +46,7 @@
 },
 "36554": {
 "when": "27.12.2026 12:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36555": {
@@ -406,7 +406,7 @@
 },
 "36618": {
 "when": "03.01.2027 12:00",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36619": {
@@ -1241,7 +1241,7 @@
 },
 "36783": {
 "when": "14.01.2027 19:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Springen"
 },
 "36784": {
@@ -1806,8 +1806,8 @@
 },
 "36923": {
 "when": "22.01.2027 18:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
+"status": "wait",
+"title": "(S+P) Longe"
 },
 "36924": {
 "when": "22.01.2027 18:00",
@@ -1838,10 +1838,5 @@
 "when": "23.01.2027 10:00",
 "status": "wait",
 "title": "(S) Dressur 1 (Anfänger)"
-},
-"36930": {
-"when": "23.01.2027 11:00",
-"status": "free",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 }
 }
