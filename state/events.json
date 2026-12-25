@@ -1,7 +1,7 @@
 {
 "36513": {
 "when": "25.12.2026 14:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Freies Reiten"
 },
 "36514": {
@@ -42,7 +42,7 @@
 "36554": {
 "when": "27.12.2026 12:30",
 "status": "mind",
-"title": "(S+P) Einzelstunde"
+"title": "(P) Einzelstunde"
 },
 "36555": {
 "when": "27.12.2026 13:00",
@@ -221,7 +221,7 @@
 },
 "36981": {
 "when": "30.12.2026 17:00",
-"status": "free",
+"status": "wait",
 "title": "(P) Cav. + Springen / E + A"
 },
 "36599": {
@@ -1016,7 +1016,7 @@
 },
 "36739": {
 "when": "11.01.2027 18:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Springtraining mit Patrick Kühn"
 },
 "36740": {
@@ -1686,7 +1686,7 @@
 },
 "36900": {
 "when": "21.01.2027 13:30",
-"status": "mind",
+"status": "wait",
 "title": "(S+P) Einzelstunde"
 },
 "36901": {
