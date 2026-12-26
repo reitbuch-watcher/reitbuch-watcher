@@ -1,28 +1,23 @@
 {
 "36514": {
 "when": "26.12.2026 14:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Freies Reiten"
 },
 "36496": {
 "when": "26.12.2026 15:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Cavaletti"
 },
 "36495": {
 "when": "26.12.2026 16:00",
-"status": "free",
+"status": "resv",
 "title": "(P) Springen"
 },
 "36970": {
 "when": "26.12.2026 17:00",
 "status": "free",
 "title": "(P) freies Springen (ohne Trainer)"
-},
-"36551": {
-"when": "27.12.2026 10:00",
-"status": "mind",
-"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36552": {
 "when": "27.12.2026 11:00",
@@ -54,18 +49,8 @@
 "status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
-"36558": {
-"when": "27.12.2026 15:00",
-"status": "mind",
-"title": "Unterricht: Umgang mit dem Pferd"
-},
-"36559": {
-"when": "27.12.2026 16:00",
-"status": "mind",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
 "36560": {
-"when": "27.12.2026 17:00",
+"when": "27.12.2026 15:00",
 "status": "wait",
 "title": "(S+P) Longe"
 },
@@ -181,7 +166,7 @@
 },
 "36591": {
 "when": "29.12.2026 18:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36592": {
@@ -276,7 +261,7 @@
 },
 "36967": {
 "when": "31.12.2026 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36968": {
@@ -1286,7 +1271,7 @@
 },
 "36794": {
 "when": "15.01.2027 16:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36795": {
@@ -1306,7 +1291,7 @@
 },
 "36798": {
 "when": "15.01.2027 17:30",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36799": {
