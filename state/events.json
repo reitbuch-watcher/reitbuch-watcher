@@ -1,9 +1,4 @@
 {
-"36513": {
-"when": "25.12.2026 14:00",
-"status": "resv",
-"title": "(S) Freies Reiten"
-},
 "36514": {
 "when": "26.12.2026 14:00",
 "status": "free",
@@ -201,7 +196,7 @@
 },
 "36594": {
 "when": "29.12.2026 19:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36595": {
@@ -1376,7 +1371,7 @@
 },
 "36812": {
 "when": "16.01.2027 15:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36813": {
@@ -1833,5 +1828,10 @@
 "when": "23.01.2027 10:00",
 "status": "wait",
 "title": "(S) Dressur 1 (Anfänger)"
+},
+"36930": {
+"when": "23.01.2027 11:00",
+"status": "free",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 }
 }
