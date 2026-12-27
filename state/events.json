@@ -1,27 +1,7 @@
 {
-"36514": {
-"when": "26.12.2026 14:00",
-"status": "resv",
-"title": "(S) Freies Reiten"
-},
-"36496": {
-"when": "26.12.2026 15:00",
-"status": "resv",
-"title": "(S+P) Cavaletti"
-},
-"36495": {
-"when": "26.12.2026 16:00",
-"status": "resv",
-"title": "(P) Springen"
-},
-"36970": {
-"when": "26.12.2026 17:00",
-"status": "resv",
-"title": "(P) freies Springen (ohne Trainer)"
-},
 "36552": {
 "when": "27.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36553": {
@@ -786,7 +766,7 @@
 },
 "36697": {
 "when": "09.01.2027 10:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 1 (Anfänger)"
 },
 "36698": {
@@ -1291,7 +1271,7 @@
 },
 "36798": {
 "when": "15.01.2027 17:30",
-"status": "mind",
+"status": "wait",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36799": {
@@ -1816,6 +1796,66 @@
 },
 "36930": {
 "when": "23.01.2027 11:00",
+"status": "free",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36931": {
+"when": "23.01.2027 12:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36932": {
+"when": "23.01.2027 12:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36933": {
+"when": "23.01.2027 13:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36934": {
+"when": "23.01.2027 13:45",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36936": {
+"when": "23.01.2027 15:00",
+"status": "mind",
+"title": "(S+P) Stangentraining"
+},
+"36937": {
+"when": "23.01.2027 16:00",
+"status": "mind",
+"title": "(S+P) Cavaletti"
+},
+"36938": {
+"when": "23.01.2027 17:00",
+"status": "mind",
+"title": "(S+P) Springen"
+},
+"36939": {
+"when": "23.01.2027 18:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36940": {
+"when": "23.01.2027 19:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36941": {
+"when": "23.01.2027 20:00",
+"status": "mind",
+"title": "(P) freies Springen (ohne Trainer)"
+},
+"36942": {
+"when": "24.01.2027 10:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36943": {
+"when": "24.01.2027 11:00",
 "status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 }
