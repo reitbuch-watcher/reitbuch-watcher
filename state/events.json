@@ -6,37 +6,37 @@
 },
 "36553": {
 "when": "27.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36554": {
 "when": "27.12.2026 12:30",
-"status": "mind",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36555": {
 "when": "27.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36556": {
 "when": "27.12.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36557": {
 "when": "27.12.2026 14:15",
-"status": "full",
+"status": "resv",
 "title": "(S) Schnupper-Reitstunde"
 },
 "36560": {
 "when": "27.12.2026 15:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Longe"
 },
 "36561": {
 "when": "27.12.2026 17:30",
-"status": "mind",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36562": {
@@ -206,7 +206,7 @@
 },
 "36602": {
 "when": "30.12.2026 20:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36864": {
@@ -241,7 +241,7 @@
 },
 "36967": {
 "when": "31.12.2026 16:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36968": {
@@ -316,7 +316,7 @@
 },
 "36610": {
 "when": "02.01.2027 15:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Stangentraining"
 },
 "36611": {
@@ -351,12 +351,12 @@
 },
 "36616": {
 "when": "03.01.2027 10:00",
-"status": "mind",
+"status": "wait",
 "title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36617": {
 "when": "03.01.2027 11:00",
-"status": "mind",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36618": {
@@ -396,7 +396,7 @@
 },
 "36625": {
 "when": "03.01.2027 16:00",
-"status": "free",
+"status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36628": {
@@ -551,7 +551,7 @@
 },
 "36657": {
 "when": "05.01.2027 18:00",
-"status": "free",
+"status": "wait",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36658": {
