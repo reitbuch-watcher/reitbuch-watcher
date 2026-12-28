@@ -1,109 +1,4 @@
 {
-"36552": {
-"when": "27.12.2026 11:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36553": {
-"when": "27.12.2026 12:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36554": {
-"when": "27.12.2026 12:30",
-"status": "resv",
-"title": "(P) Einzelstunde"
-},
-"36555": {
-"when": "27.12.2026 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36556": {
-"when": "27.12.2026 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36557": {
-"when": "27.12.2026 14:15",
-"status": "resv",
-"title": "(S) Schnupper-Reitstunde"
-},
-"36560": {
-"when": "27.12.2026 15:00",
-"status": "resv",
-"title": "(S+P) Longe"
-},
-"36561": {
-"when": "27.12.2026 17:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36562": {
-"when": "27.12.2026 18:00",
-"status": "mind",
-"title": "(S+P) Einzelstunde"
-},
-"36563": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
-},
-"36564": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
-},
-"36565": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
-},
-"36566": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
-},
-"36567": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
-},
-"36568": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
-},
-"36569": {
-"when": "27.12.2026 20:00",
-"status": "mind",
-"title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
-},
-"36570": {
-"when": "27.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
-},
-"36571": {
-"when": "27.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
-},
-"36572": {
-"when": "27.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
-},
-"36573": {
-"when": "27.12.2026 21:00",
-"status": "mind",
-"title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
-},
-"36574": {
-"when": "27.12.2026 21:00",
-"status": "free",
-"title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
-},
 "36583": {
 "when": "29.12.2026 11:00",
 "status": "free",
@@ -146,7 +41,7 @@
 },
 "36591": {
 "when": "29.12.2026 18:00",
-"status": "free",
+"status": "wait",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36592": {
@@ -181,7 +76,7 @@
 },
 "36981": {
 "when": "30.12.2026 17:00",
-"status": "wait",
+"status": "free",
 "title": "(P) Cav. + Springen / E + A"
 },
 "36599": {
@@ -551,7 +446,7 @@
 },
 "36657": {
 "when": "05.01.2027 18:00",
-"status": "wait",
+"status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36658": {
@@ -566,7 +461,7 @@
 },
 "36660": {
 "when": "05.01.2027 19:00",
-"status": "free",
+"status": "wait",
 "title": "(S) Dressur 3 (Aufbau)"
 },
 "36661": {
@@ -706,7 +601,7 @@
 },
 "36685": {
 "when": "08.01.2027 16:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36686": {
@@ -1196,7 +1091,7 @@
 },
 "36783": {
 "when": "14.01.2027 19:00",
-"status": "free",
+"status": "wait",
 "title": "(S+P) Springen"
 },
 "36784": {
@@ -1246,7 +1141,7 @@
 },
 "36793": {
 "when": "15.01.2027 16:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36794": {
@@ -1516,7 +1411,7 @@
 },
 "36876": {
 "when": "19.01.2027 12:00",
-"status": "mind",
+"status": "wait",
 "title": "Beritt mit Vor- und Nachbereitung"
 },
 "36877": {
@@ -1858,5 +1753,105 @@
 "when": "24.01.2027 11:00",
 "status": "free",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36944": {
+"when": "24.01.2027 12:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36945": {
+"when": "24.01.2027 12:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36946": {
+"when": "24.01.2027 13:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36947": {
+"when": "24.01.2027 13:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36948": {
+"when": "24.01.2027 14:15",
+"status": "mind",
+"title": "(S) Schnupper-Reitstunde"
+},
+"36949": {
+"when": "24.01.2027 15:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36950": {
+"when": "24.01.2027 15:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36951": {
+"when": "24.01.2027 16:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"36952": {
+"when": "24.01.2027 17:00",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36953": {
+"when": "24.01.2027 17:30",
+"status": "mind",
+"title": "(S+P) Einzelstunde"
+},
+"36954": {
+"when": "24.01.2027 18:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36955": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Miriam - Beritt und Einzelstunden ohne festen Termin"
+},
+"36956": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Joey - Beritt und Einzelstunden ohne festen Termin"
+},
+"36957": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Susi - Beritt und Einzelstunden ohne festen Termin"
+},
+"36958": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt und Einzelstunden ohne festen Termin"
+},
+"36959": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Jaro - Beritt und Einzelstunden ohne festen Termin"
+},
+"36960": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
+},
+"36961": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
+},
+"36962": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
+},
+"36963": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
 }
 }
