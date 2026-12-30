@@ -1,32 +1,32 @@
 {
 "36597": {
 "when": "30.12.2026 16:00",
-"status": "mind",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36981": {
 "when": "30.12.2026 17:00",
-"status": "free",
+"status": "resv",
 "title": "(P) Cav. + Springen / E + A"
 },
 "36599": {
 "when": "30.12.2026 17:45",
-"status": "full",
+"status": "resv",
 "title": "(S) Schnupper-Reitstunde"
 },
 "37097": {
 "when": "30.12.2026 18:00",
-"status": "wait",
+"status": "resv",
 "title": "(P) Springen Einzel Jaroslav Pikolon"
 },
 "36600": {
 "when": "30.12.2026 18:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36602": {
 "when": "30.12.2026 19:00",
-"status": "free",
+"status": "resv",
 "title": "(S+P) Stangentraining"
 },
 "36864": {
