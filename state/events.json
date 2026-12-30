@@ -1,74 +1,4 @@
 {
-"36583": {
-"when": "29.12.2026 11:00",
-"status": "resv",
-"title": "(S+P) Hausfrauen Dressur"
-},
-"36584": {
-"when": "29.12.2026 12:00",
-"status": "resv",
-"title": "Beritt mit Vor- und Nachbereitung"
-},
-"36585": {
-"when": "29.12.2026 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36586": {
-"when": "29.12.2026 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36587": {
-"when": "29.12.2026 14:00",
-"status": "resv",
-"title": "(S) Longen- und Einzelstunden Anfänger"
-},
-"36588": {
-"when": "29.12.2026 16:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36589": {
-"when": "29.12.2026 17:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36590": {
-"when": "29.12.2026 17:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36591": {
-"when": "29.12.2026 18:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36592": {
-"when": "29.12.2026 18:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36593": {
-"when": "29.12.2026 18:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36594": {
-"when": "29.12.2026 19:00",
-"status": "resv",
-"title": "(S) Dressur 3 (Aufbau)"
-},
-"36595": {
-"when": "29.12.2026 19:00",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"36596": {
-"when": "29.12.2026 19:30",
-"status": "resv",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
 "36597": {
 "when": "30.12.2026 16:00",
 "status": "mind",
@@ -123,11 +53,6 @@
 "when": "31.12.2026 13:30",
 "status": "wait",
 "title": "(S+P) Einzelstunde"
-},
-"36857": {
-"when": "31.12.2026 14:00",
-"status": "mind",
-"title": "(S) Longen- und Einzelstunden Anfänger"
 },
 "36967": {
 "when": "31.12.2026 15:30",
@@ -204,6 +129,11 @@
 "status": "full",
 "title": "(S) Schnupper-Reitstunde"
 },
+"36612": {
+"when": "02.01.2027 14:00",
+"status": "wait",
+"title": "(P) Springen"
+},
 "36610": {
 "when": "02.01.2027 15:00",
 "status": "free",
@@ -213,11 +143,6 @@
 "when": "02.01.2027 16:00",
 "status": "wait",
 "title": "(S+P) Cavaletti"
-},
-"36612": {
-"when": "02.01.2027 17:00",
-"status": "wait",
-"title": "(S+P) Springen"
 },
 "36613": {
 "when": "02.01.2027 18:00",
@@ -1116,7 +1041,7 @@
 },
 "36789": {
 "when": "15.01.2027 15:00",
-"status": "wait",
+"status": "mind",
 "title": "(P) Dressur-Einzel Anna-Lena Michalke"
 },
 "36790": {
@@ -1833,5 +1758,85 @@
 "when": "24.01.2027 20:00",
 "status": "mind",
 "title": "Wochenpool Anna-Lena (ext.) - Beritt und Einzelstunden ohne festen Termin"
+},
+"36961": {
+"when": "24.01.2027 20:00",
+"status": "mind",
+"title": "Wochenpool Sigrid - Beritt und Einzelstunden ohne festen Termin"
+},
+"36962": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Miriam - Beritt mit Vor- und Nachbereitung"
+},
+"36963": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Uli - Beritt mit Vor- und Nachbereitung"
+},
+"36964": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Jaro - Beritt mit Vor- und Nachbereitung"
+},
+"36965": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Susi - Beritt mit Vor- und Nachbereitung"
+},
+"36966": {
+"when": "24.01.2027 21:00",
+"status": "mind",
+"title": "Wochenpool Joey - Beritt mit Vor- und Nachbereitung"
+},
+"36983": {
+"when": "25.01.2027 17:00",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36984": {
+"when": "25.01.2027 17:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36985": {
+"when": "25.01.2027 17:45",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36986": {
+"when": "25.01.2027 18:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36987": {
+"when": "25.01.2027 18:30",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36988": {
+"when": "25.01.2027 18:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36989": {
+"when": "25.01.2027 19:00",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36990": {
+"when": "25.01.2027 19:15",
+"status": "mind",
+"title": "(P) Springtraining mit Patrick Kühn"
+},
+"36991": {
+"when": "25.01.2027 19:30",
+"status": "wait",
+"title": "(P) Einzelstunde"
+},
+"36992": {
+"when": "26.01.2027 11:00",
+"status": "wait",
+"title": "(S+P) Hausfrauen Dressur"
 }
 }
