@@ -1,17 +1,17 @@
 {
 "36864": {
 "when": "31.12.2026 11:00",
-"status": "free",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36851": {
 "when": "31.12.2026 12:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36854": {
 "when": "31.12.2026 12:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36855": {
@@ -62,11 +62,6 @@
 "36842": {
 "when": "01.01.2027 15:00",
 "status": "free",
-"title": "(S+P) Feiertags-Dressur-Unterricht"
-},
-"36843": {
-"when": "01.01.2027 16:00",
-"status": "mind",
 "title": "(S+P) Feiertags-Dressur-Unterricht"
 },
 "36603": {
@@ -1296,7 +1291,7 @@
 },
 "36875": {
 "when": "19.01.2027 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36876": {
@@ -1376,7 +1371,7 @@
 },
 "36982": {
 "when": "20.01.2027 17:00",
-"status": "mind",
+"status": "free",
 "title": "(P) Cav. + Springen / E + A"
 },
 "36891": {
@@ -1391,7 +1386,7 @@
 },
 "36892": {
 "when": "20.01.2027 18:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36893": {
@@ -1806,7 +1801,7 @@
 },
 "36992": {
 "when": "26.01.2027 11:00",
-"status": "wait",
+"status": "free",
 "title": "(S+P) Hausfrauen Dressur"
 },
 "36993": {
@@ -1836,6 +1831,26 @@
 },
 "36998": {
 "when": "26.01.2027 17:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36999": {
+"when": "26.01.2027 17:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"37000": {
+"when": "26.01.2027 18:00",
+"status": "mind",
+"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"37001": {
+"when": "26.01.2027 18:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"37002": {
+"when": "26.01.2027 18:30",
 "status": "wait",
 "title": "(P) Dressur-Einzel Bendix Eichholz"
 }
