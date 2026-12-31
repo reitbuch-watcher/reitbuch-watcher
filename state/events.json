@@ -1,34 +1,4 @@
 {
-"36597": {
-"when": "30.12.2026 16:00",
-"status": "resv",
-"title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"36981": {
-"when": "30.12.2026 17:00",
-"status": "resv",
-"title": "(P) Cav. + Springen / E + A"
-},
-"36599": {
-"when": "30.12.2026 17:45",
-"status": "resv",
-"title": "(S) Schnupper-Reitstunde"
-},
-"37097": {
-"when": "30.12.2026 18:00",
-"status": "resv",
-"title": "(P) Springen Einzel Jaroslav Pikolon"
-},
-"36600": {
-"when": "30.12.2026 18:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36602": {
-"when": "30.12.2026 19:00",
-"status": "resv",
-"title": "(S+P) Stangentraining"
-},
 "36864": {
 "when": "31.12.2026 11:00",
 "status": "free",
@@ -91,7 +61,7 @@
 },
 "36842": {
 "when": "01.01.2027 15:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Feiertags-Dressur-Unterricht"
 },
 "36843": {
@@ -1838,5 +1808,35 @@
 "when": "26.01.2027 11:00",
 "status": "wait",
 "title": "(S+P) Hausfrauen Dressur"
+},
+"36993": {
+"when": "26.01.2027 12:00",
+"status": "mind",
+"title": "Beritt mit Vor- und Nachbereitung"
+},
+"36994": {
+"when": "26.01.2027 13:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36995": {
+"when": "26.01.2027 13:30",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
+},
+"36996": {
+"when": "26.01.2027 14:00",
+"status": "mind",
+"title": "(S) Longen- und Einzelstunden Anfänger"
+},
+"36997": {
+"when": "26.01.2027 16:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"36998": {
+"when": "26.01.2027 17:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
 }
 }
