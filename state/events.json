@@ -16,27 +16,27 @@
 },
 "36855": {
 "when": "31.12.2026 13:00",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36856": {
 "when": "31.12.2026 13:30",
-"status": "wait",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36967": {
 "when": "31.12.2026 15:30",
-"status": "mind",
+"status": "resv",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
 },
 "36969": {
 "when": "31.12.2026 16:30",
-"status": "mind",
+"status": "resv",
 "title": "(P) Einzelstunde"
 },
 "36968": {
 "when": "31.12.2026 17:00",
-"status": "mind",
+"status": "resv",
 "title": "(S+P) Einzelstunde"
 },
 "36849": {
@@ -86,8 +86,8 @@
 },
 "36607": {
 "when": "02.01.2027 13:00",
-"status": "mind",
-"title": "(S) Longen- und Einzelstunden Anfänger"
+"status": "wait",
+"title": "(S+P) Einzelstunde"
 },
 "36608": {
 "when": "02.01.2027 13:45",
@@ -401,7 +401,7 @@
 },
 "36668": {
 "when": "07.01.2027 13:30",
-"status": "wait",
+"status": "mind",
 "title": "(S+P) Einzelstunde"
 },
 "36669": {
@@ -1606,7 +1606,7 @@
 },
 "36937": {
 "when": "23.01.2027 16:00",
-"status": "mind",
+"status": "free",
 "title": "(S+P) Cavaletti"
 },
 "36938": {
@@ -1843,15 +1843,5 @@
 "when": "26.01.2027 18:00",
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
-},
-"37001": {
-"when": "26.01.2027 18:00",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
-},
-"37002": {
-"when": "26.01.2027 18:30",
-"status": "wait",
-"title": "(P) Dressur-Einzel Bendix Eichholz"
 }
 }
