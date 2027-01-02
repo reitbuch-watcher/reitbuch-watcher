@@ -1,29 +1,4 @@
 {
-"36849": {
-"when": "01.01.2027 13:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36844": {
-"when": "01.01.2027 13:30",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36845": {
-"when": "01.01.2027 14:00",
-"status": "resv",
-"title": "(S+P) Einzelstunde"
-},
-"36846": {
-"when": "01.01.2027 14:30",
-"status": "resv",
-"title": "(S+P) Longe"
-},
-"36842": {
-"when": "01.01.2027 15:00",
-"status": "resv",
-"title": "(S+P) Feiertags-Dressur-Unterricht"
-},
 "36603": {
 "when": "02.01.2027 10:00",
 "status": "free",
@@ -1868,5 +1843,25 @@
 "when": "27.01.2027 19:00",
 "status": "mind",
 "title": "(S) Dressur 2 (Grundlagen) + P (WL)"
+},
+"37016": {
+"when": "27.01.2027 19:00",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"37017": {
+"when": "27.01.2027 19:30",
+"status": "wait",
+"title": "(P) Dressur-Einzel Bendix Eichholz"
+},
+"37018": {
+"when": "27.01.2027 20:00",
+"status": "free",
+"title": "(S+P) Stangentraining"
+},
+"37019": {
+"when": "28.01.2027 11:00",
+"status": "wait",
+"title": "(S+P) Einzelstunde"
 }
 }
